@@ -574,5 +574,23 @@
     "key": "注册 Vercel 账号 → Dashboard → AI Gateway → Get API Key",
     "limits": "免费层：$5/月额度；付费层按量，零加价",
     "notes": "OpenAI 兼容网关；无预存费门槛；需 Vercel 账号（免信用卡可领免费额度）；定价见官网模型页"
+  },
+  {
+    "id": "haimaker",
+    "layer": "llm_value",
+    "name": "Haimaker（AI API 网关）",
+    "api": "api.haimaker.ai/v1",
+    "key": "注册 haimaker.ai → API key",
+    "limits": "按量计费，大模型无平台加成（与上游同价）；haimaker/auto 自动路由；免费额度以官网为准",
+    "notes": "OpenAI 兼容；单 key 路由 29 家 300+ 模型；免订阅；需代理"
+  },
+  {
+    "id": "kie_ai",
+    "layer": "video_value",
+    "name": "Kie.ai（视频/图像/音乐/LLM 聚合）",
+    "api": "kie.ai（docs.kie.ai）",
+    "key": "注册 → 免费 API key",
+    "limits": "新用户 80 免费 credit（≈$0.40）；credit 不过期；按量价最高 40% off 官方/Fal；失败任务免费",
+    "notes": "跨模态聚合（视频/图像/音乐/chat 共 700+ 模型）；LTX 2.5/Vidu 等打折；需代理"
   }
 ]

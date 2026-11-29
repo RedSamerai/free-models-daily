@@ -96,6 +96,7 @@
 | LTX（Lightricks 云） | ltx.studio | 云端价 | ◻ |
 | Runway | runway.com 开发者定价 | 单秒价 | ◻ |
 | Google Gemini Omni / Veo | ai.google.dev | 单秒价 | ✅ |
+| Kie.ai | kie.ai/pricing <br>docs.kie.ai | 新用户 80 免费 credit（≈$0.40）；按量最高 40% off 官方/Fal；失败免费 | ✅ 2026-11-30 |
 
 ### 高性价比生图（image-value）
 | 厂商 | 源 URL | 抓什么 | 状态 |
@@ -114,6 +115,7 @@
 | Vercel AI Gateway | ai-gateway.vercel.sh/v1/models <br>vercel.com/docs/ai-gateway/pricing | $5/月免费额度；零加价按量；OpenAI兼容 | ✅ |
 | AIMLAPI | aimlapi.com <br>/best-ai-apis-for-free | 10M starter tokens；免费 playground；公开定价 | ◻ |
 | CloseAI | closeai-asia.com <br>/pricing | 企业级官方转发；1.1x~1.5x倍率；需预充值¥5000起 | ◻ |
+| Haimaker | haimaker.ai/model-api <br>docs.haimaker.ai | 按量无平台加成（大模型与上游同价）；29 家 300+ 模型单 key；haimaker/auto 路由 | ✅ 2026-11-30 |
 
 ### 开源可本地（oss-local）
 | 源 | 抓什么 | 状态 |
