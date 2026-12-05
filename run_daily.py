@@ -7,6 +7,9 @@
 """
 import json, os, re, sys, ssl, datetime, urllib.request, urllib.parse, subprocess, hashlib
 
+# Hermes Tools 版 git (ucrt64/bin/git.exe) 启动失败(缺 git.dll)，用系统 git 绝对路径
+GIT = r"C:\Program Files\Git\bin\git.exe"
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONFIG = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
 VENDORS = json.load(open(os.path.join(ROOT, "vendors.json"), encoding="utf-8"))
@@ -313,13 +316,13 @@ def update_readme(today, has_update):
 
 # ---------- git ----------
 def git(*args, check=True):
-    r = subprocess.run(["git"] + list(args), cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run([GIT] + list(args), cwd=ROOT, capture_output=True, text=True)
     if check and r.returncode != 0:
         raise SystemExit(f"git {' '.join(args)} failed:\n{r.stderr}")
     return r
 
 def ensure_remote():
-    remotes = subprocess.run(["git","remote"], cwd=ROOT, capture_output=True, text=True).stdout
+    remotes = subprocess.run([GIT,"remote"], cwd=ROOT, capture_output=True, text=True).stdout
     if "origin" not in remotes:
         git("remote", "add", "origin", CONFIG["git_remote"], check=False)
         print("  remote origin:", CONFIG["git_remote"])
@@ -335,7 +338,7 @@ def commit_push(today, has_update):
     except SystemExit:
         pass
     # push 可能因无远端仓失败 → 提示
-    r = subprocess.run(["git","push","-u","origin",CONFIG.get("branch","main")], cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run([GIT,"push","-u","origin",CONFIG.get("branch","main")], cwd=ROOT, capture_output=True, text=True)
     if r.returncode != 0:
         print("  ⚠️ push 未成功（远端仓可能还不存在）：", r.stderr.strip().splitlines()[-1] if r.stderr else "")
 

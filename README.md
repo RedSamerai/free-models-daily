@@ -41,7 +41,7 @@ Six layers, all bilingual. The two cost-effective layers carry **live unit price
 3. **Data sources** → [`sources.md`](sources.md)
 
 <!-- LATEST_DAILY -->
-> 📄 最近更新 / Latest changelog：[`daily/2026-12-02.md`](daily/2026-12-02.md)
+> 📄 最近更新 / Latest changelog：[`daily/2026-12-06.md`](daily/2026-12-06.md)
 <!-- /LATEST_DAILY -->
 
 ## 更新节奏 / Update cadence
