@@ -592,5 +592,14 @@
     "key": "注册 → 免费 API key",
     "limits": "新用户 80 免费 credit（≈$0.40）；credit 不过期；按量价最高 40% off 官方/Fal；失败任务免费",
     "notes": "跨模态聚合（视频/图像/音乐/chat 共 700+ 模型）；LTX 2.5/Vidu 等打折；需代理"
+  },
+  {
+    "id": "longcat",
+    "layer": "llm_value",
+    "name": "美团 LongCat（LongCat-2.5）",
+    "api": "https://api.longcat.chat/openai",
+    "key": "注册 longcat.chat/platform（手机/邮箱，国内需实名）→ API Keys 页创建",
+    "limits": "LongCat-2.5 限时价：输入 ¥2/M($0.30/M)，缓存命中 ¥0.04/M($0.006/M≈免费)，输出 ¥8/M($1.20/M)；1M 上下文/256K 输出；按量付费需预充值或购 Token 包(30天有效)；现行官方文档无每日免费额度（社区：2026-03 曾有 5500万/日，2026-06 起称已调整），以官网为准",
+    "notes": "美团(三快)官方，主体可信；OpenAI+Anthropic 双格式（Anthropic base=https://api.longcat.chat/anthropic）；北京直连 2026-12-07 实测存活(401=需key)；缓存命中价为常规1/50，长上下文稳定场景性价比极高"
   }
 ]

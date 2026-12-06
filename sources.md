@@ -116,6 +116,7 @@
 | AIMLAPI | aimlapi.com <br>/best-ai-apis-for-free | 10M starter tokens；免费 playground；公开定价 | ◻ |
 | CloseAI | closeai-asia.com <br>/pricing | 企业级官方转发；1.1x~1.5x倍率；需预充值¥5000起 | ◻ |
 | Haimaker | haimaker.ai/model-api <br>docs.haimaker.ai | 按量无平台加成（大模型与上游同价）；29 家 300+ 模型单 key；haimaker/auto 路由 | ✅ 2026-11-30 |
+| 美团 LongCat | longcat.chat/platform <br>docs: /platform/docs/zh/pricing/longcat-2.5 | LongCat-2.5 限时价：输入 ¥2/$0.30/M（缓存命中 ¥0.04/$0.006/M≈免费），输出 ¥8/$1.20/M；OpenAI+Anthropic 双格式；现行文档无每日免费额度（2026-03 曾有 5500万/日，06 起社区称已调），以官网为准 | ✅ 2026-12-07 |
 
 ### 开源可本地（oss-local）
 | 源 | 抓什么 | 状态 |
