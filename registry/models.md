@@ -1,14 +1,14 @@
 # 模型 API 注册表（living index）
 
-_as-of: 2026-12-16 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 / 备注_
+_as-of: 2026-12-17 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 / 备注_
 
 
 ## 免费 LLM API / Free LLM API
 
 ### 实抓免费模型池（OpenRouter，17 个）
 
+- `google/lyria-4` · 1048576 ctx
 - `scaledown/toolcall-fast:free` · 100000 ctx
-- `meta/muse-ember-1.1:free` · 1048576 ctx
 - `~recursive/flint-latest:free` · 262144 ctx
 - `recursive/flint-v1.1:free` · 262144 ctx
 - `scaledown/toolcall:free` · 1000000 ctx
@@ -158,7 +158,7 @@ _as-of: 2026-12-16 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 
 - `KittenML/multimodal.cpp-ggufs` (3 👍) [2026-12-11]
 - `exalandru/Stylus-4B` (3 👍) [2026-12-11]
-- `dc-ai/AnyFlow2-LoRA-Collections` (35 👍) [2026-12-04]
+- `dc-ai/AnyFlow2-LoRA-Collections` (37 👍) [2026-12-04]
 - `muaaziqbal/AURION` (3 👍) [2026-12-02]
 - `Xdghgygufyr/my-model-v01` (3 👍) [2026-11-06]
 - `ReDiverse/ReDiverse` (3 👍) [2026-10-11]
@@ -167,7 +167,7 @@ _as-of: 2026-12-16 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - `SanDiegoDude/Cosmos3-Nano-nf4` (4 👍) [2026-06-02]
 - `cyberneurova/CyberNeurova-Lance-3B-abliterated` (8 👍) [2026-05-20]
 - `OmerHagage/ltx2-greenscreen-avatar-ic-lora-vertical-v1` (24 👍) [2026-05-13]
-- `realrebelai/LOW_VRAM_Workflows` (63 👍) [2026-03-20]
+- `realrebelai/LOW_VRAM_Workflows` (64 👍) [2026-03-20]
 - `atMrMattV/Visione` (6 👍) [2026-03-10]
 - `Backup-bdg/Xoron-Dev-MultiMoe` (9 👍) [2026-01-23]
 
@@ -314,7 +314,7 @@ _as-of: 2026-12-16 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 获取 Key：开发者中心 API key
 - 限额/额度：分分辨率按量（实抓价见下方·官网）
 - 备注：国内可直连
-- 实抓价目（节选，最低档起）：$1、$2（https://klingai.com/app/pricing，as of 2026-12-16）
+- 实抓价目（节选，最低档起）：$1、$2（https://klingai.com/app/pricing，as of 2026-12-17）
 ### Kie.ai（视频/图像/音乐/LLM 聚合）
 - 官方接入：kie.ai（docs.kie.ai）
 - 获取 Key：注册 → 免费 API key
@@ -328,25 +328,25 @@ _as-of: 2026-12-16 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 获取 Key：xAI 控制台 → API key
 - 限额/额度：按张付费（便宜档）
 - 备注：需代理
-- 实抓价目（节选，最低档起）：$0.02、$0.08、$0.1、$0.2（https://docs.x.ai/，as of 2026-12-16）
+- 实抓价目（节选，最低档起）：$0.02、$0.08、$0.1、$0.2（https://docs.x.ai/，as of 2026-12-17）
 ### fal.ai（开源图/视频托管）
 - 官方接入：fal.ai
 - 获取 Key：注册 → API key；有试用额度
 - 限额/额度：开源模型按量极便宜（实抓价见下方）
 - 备注：需代理；开源模型最便宜档
-- 实抓价目（节选，最低档起）：$0.0002、$0.002、$0.003、$0.005（https://fal.ai/pricing，as of 2026-12-16）
+- 实抓价目（节选，最低档起）：$0.0002、$0.002、$0.003、$0.005（https://fal.ai/pricing，as of 2026-12-17）
 ### Together / Novita（便宜推理）
 - 官方接入：api.together.ai · novita.ai
 - 获取 Key：注册 → API key
 - 限额/额度：开源模型按量，极便宜
 - 备注：需代理
-- 实抓价目（节选，最低档起）：$0、$0.0015、$0.0017、$0.0019（https://www.together.ai/pricing，as of 2026-12-16）
+- 实抓价目（节选，最低档起）：$0、$0.0015、$0.0017、$0.0019（https://www.together.ai/pricing，as of 2026-12-17）
 ### 硅基流动（国产便宜档）
 - 官方接入：api.siliconflow.cn
 - 获取 Key：注册 → API 密钥
 - 限额/额度：开源模型按量；部分免费
 - 备注：国内可直连
-- 实抓价目（节选，最低档起）：$6、$7、$11（https://cloud.siliconflow.cn/pricing，as of 2026-12-16）
+- 实抓价目（节选，最低档起）：$6、$7、$11（https://cloud.siliconflow.cn/pricing，as of 2026-12-17）
 ### Replicate（便宜推理）
 - 官方接入：replicate.com
 - 获取 Key：注册 → API tokens
