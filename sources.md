@@ -45,6 +45,11 @@
 | SambaNova | developer.sambanovai.com | 需卡 + $5 试用 | ◻ |
 | Together AI | api.together.ai | 免费额度（常变动） | ✅ |
 | Aion Labs | aionlabs.ai | 免费 15 RPM | ◻ |
+| Aion Labs | aionlabs.ai <br>api.aionlabs.ai/v1/models | 免费档 20,000 tokens/日、6 模型全可用；卡验证不扣费 | ✅ 2026-12-21 |
+| Gonka Broker | app.gonkabroker.com <br>proxy.gonkabroker.com/v1/models | 4 个免费模型（GLM-5.3-Flash / DeepSeek-V4-Flash / MiniMax-M2.7），约 1M tokens/月 | ✅ 2026-12-21 |
+| Pollinations 文本 API | text.pollinations.ai/openai <br>gen.pollinations.ai/docs | 匿名免费层（当前 openai-fast）；MIT 开源可自建 | ✅ 2026-12-21 |
+| OpenCode Zen | opencode.ai/auth <br>opencode.ai/zen/v1/models | 20 个限时免费模型（含 *-free 后缀）；官方注明免费 chat 模型需在 OpenCode 内用 | ✅ 2026-12-21 |
+| Ollama Cloud | ollama.com/settings/keys <br>ollama.com/v1/models | 云端模型按量付费（$0 档仅本地跑）；免费额度以官网为准 | ◻ |
 | 讯飞星火 | open-platform.xfyun.cn | 每模型 20万 token；国内直连 | ✅ |
 | 火山方舟（豆包） | volcengine.com/ark | 每模型 50万 token 免费 | ◻ |
 | 百度千帆 | cloud.baidu.com/qianfan | 新用户 100万/模型；国内直连 | ◻ |
@@ -82,6 +87,7 @@
 | FLUX（Black Forest Labs） | 官方 API | FLUX.1 schnell 常免费；需代理 | ◻ |
 | GPT Image / DALL-E | OpenAI 官方 API | 免费额度小 | ◻ |
 | Leonardo / Ideogram / Krea / Recraft | 各自官网 | 免费每日额度；需代理 | ◻ |
+| Pollinations 免费生图 | image.pollinations.ai/prompt/{prompt} | 无需 key；每 IP 45 秒 1 张、≤768×768；MIT 开源 | ✅ 2026-12-21 |
 
 ### 高性价比生视频（video-value）
 > 直接列模型 + 记录单秒/单片价供排序，不做"≈顶配 90%"对比标注。
@@ -117,6 +123,12 @@
 | CloseAI | closeai-asia.com <br>/pricing | 企业级官方转发；1.1x~1.5x倍率；需预充值¥5000起 | ◻ |
 | Haimaker | haimaker.ai/model-api <br>docs.haimaker.ai | 按量无平台加成（大模型与上游同价）；29 家 300+ 模型单 key；haimaker/auto 路由 | ✅ 2026-11-30 |
 | 美团 LongCat | longcat.chat/platform <br>docs: /platform/docs/zh/pricing/longcat-2.5 | LongCat-2.5 限时价：输入 ¥2/$0.30/M（缓存命中 ¥0.04/$0.006/M≈免费），输出 ¥8/$1.20/M；OpenAI+Anthropic 双格式；现行文档无每日免费额度（2026-03 曾有 5500万/日，06 起社区称已调），以官网为准 | ✅ 2026-12-07 |
+| UIUIAPI | uiuiapi.com <br>api1.uiuiapi.com/api/pricing | 官方转发 3.7 CNY=1 USD（≈官网价 49.3%）；163 模型公开价；最低分组倍率 0.5 | ✅ 2026-12-21 |
+| AIMLAPI | aimlapi.com <br>api.aimlapi.com/api/v1/models | 1484 模型；设免费模型档 + 免卡 playground；$20 起预付 | ✅ 2026-12-21 |
+| Atlas Cloud | atlascloud.ai <br>api.atlascloud.ai/v1/models | Coding Plan $10/月起（16.5M points/周，兼容 Claude Code/Codex/Cline/OpenCode）；606 模型按量价公开；图像视频多有 giveback 折扣 | ✅ 2026-12-21 |
+| NanoGPT | nano-gpt.com <br>api.nano-gpt.com/api/v1 | PRO $12/月含 60M input tokens/周 + 100 图/日（Web 与 API 同享）；按量 $0.10 起 | ✅ 2026-12-21 |
+| No.1-API | api.rcouyi.com <br>platform.rcouyi.com | USD 定价汇率 6.7，tier 0.75x/1x；7 条线路自建 CDN；无免费层 | ✅ 2026-12-21 |
+| CloseAI | closeai-asia.com <br>api.openai-proxy.org/v1/models | 官方转发 1.1x~1.5x 倍率 + 消费返现；支持对公开票；无免费层 | ✅ 2026-12-21 |
 
 ### 开源可本地（oss-local）
 | 源 | 抓什么 | 状态 |
@@ -148,6 +160,7 @@
 
 1. OpenRouter 免费池新 :free 模型（§A）→ 若属新厂商 → 追加 §B。
 2. mnfst/awesome-free-llm-apis 仓库 diff（外部维护的活清单，交叉验证）。
+   - 现行主源改为 open-free-llm-api/awesome-freellm-apis 的 status.json（机器可读，23 provider / 305 免费模型，每日更新），已登记进 config.json discovery_feeds。
 3. HF 当日 trending 新模型 → 判所属厂商/开源 org。
 4. 官方 changelog 命中"停服/涨价/新免费" → daily 新闻块。
 5. web_search 兜底（默认每周 1 次：free LLM API free tier 当月 / free AI video generation API 当月）→ 命中先活抓官网确认才进 registry。

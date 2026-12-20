@@ -78,19 +78,27 @@ def agnes(prompt, max_tokens=4000, system="你是严谨的技术翻译，只输�
                        "max_tokens": max_tokens, "temperature": 0.2}).encode()
     import time
     last = None
+    # apihub.agnes-ai.com 直连常被 DNS 污染（WinError 10060），先直连、失败再走本地代理 7897
+    proxy = CONFIG.get("proxy", {}).get("agnes") or CONFIG.get("proxy", {}).get("huggingface")
+    openers = []
+    if proxy:
+        openers.append(("proxy", urllib.request.build_opener(urllib.request.ProxyHandler({"http": proxy, "https": proxy}))))
+    openers.append(("direct", urllib.request.build_opener(urllib.request.ProxyHandler({}))))
     for a in range(3):
-        req = urllib.request.Request(AGNES_BASE + "/chat/completions", data=body,
-                                    headers={"Authorization": "Bearer " + AGNES_KEY, "Content-Type": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=120, context=ssl.create_default_context()) as r:
-                data = json.loads(r.read().decode())
-            txt = data["choices"][0]["message"]["content"].strip()
-            m = re.search(r"\{.*\}", txt, re.DOTALL)
-            return json.loads(m.group(0)) if m else json.loads(txt)
-        except Exception as e:
-            last = e
-            if a < 2:
-                time.sleep(150)
+        for label, op in openers:
+            req = urllib.request.Request(AGNES_BASE + "/chat/completions", data=body,
+                                        headers={"Authorization": "Bearer " + AGNES_KEY, "Content-Type": "application/json"})
+            try:
+                with op.open(req, timeout=45) as r:
+                    data = json.loads(r.read().decode())
+                txt = data["choices"][0]["message"]["content"].strip()
+                m = re.search(r"\{.*\}", txt, re.DOTALL)
+                return json.loads(m.group(0)) if m else json.loads(txt)
+            except Exception as e:
+                last = e
+                continue
+        if a < 2:
+            time.sleep(30)
     print(f"    AGNES 翻译重试后仍失败，本次 EN 降级为缺省: {last}")
     return {}
 
@@ -192,7 +200,7 @@ def translate_vendors():
     prompt = ("把这些中文 AI 模型厂商条目翻译成英文 JSON。输出 {id: {en_name,en_api,en_key,en_limits,en_notes}}。"
               "规则：EN 版必须省略任何中国专属备注（如 需代理/科学上网/国内直连/手机号/实名），只保留通用信息；"
               "忠实翻译，不要新增信息，不要机翻腔。只输出 JSON。")
-    data = agnes(prompt + "\n\n" + json.dumps(payload, ensure_ascii=False), max_tokens=8000) or {}
+    data = agnes(prompt + chr(10) + chr(10) + json.dumps(payload, ensure_ascii=False), max_tokens=16000) or {}
     en = {}
     for vid, e in data.items():
         # QA: 从 EN 字段里清掉漏进来的 CN-only token
@@ -228,6 +236,7 @@ LAYER_TITLE = {
   "video_value": ("高性价比生视频", "Cost-Effective Video"),
   "image_value": ("高性价比生图", "Cost-Effective Image"),
   "audio_free": ("免费 TTS 语音", "Free TTS / Voice"),
+  "llm_value": ("付费 LLM 聚合路由", "Paid LLM API Aggregators"),
 }
 def build_registry(vendors, en, machine_or, vp=None):
     vp = vp or {}

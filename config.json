@@ -7,7 +7,8 @@
   },
   "branch": "main",
   "proxy": {
-    "huggingface": "http://127.0.0.1:7897"
+    "huggingface": "http://127.0.0.1:7897",
+    "agnes": "http://127.0.0.1:7897"
   },
   "endpoints": {
     "openrouter_models": "https://openrouter.ai/api/v1/models",
@@ -71,6 +72,11 @@
       "id": "awesome-ai-api-proxy",
       "url": "https://raw.githubusercontent.com/howardpen9/awesome-ai-api-proxy/main/data/providers.yaml",
       "note": "AI API 路由/中转站 活索引(约42家, schema: type=aggregator/official-relay/mixed/reverse/gateway-oss, status=active/unverified/inactive)。每周 diff；仅对【新的 aggregator/official-relay + active + 公网托管(个人中转站剔除)】条目 curl 活验后再加 curation。Unorouter 类聚合路由的母索引。"
+    },
+    {
+      "id": "awesome-freellm-apis",
+      "url": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
+      "note": "免费 LLM API 结构化活索引（status.json，机器可读；23 家 provider / 305 个免费模型，每日更新，2026-12-20 实拉）。schema: providers[].provider/slug/status/free_models_count/base_url/api_key_url。每周 diff；新增 provider 需 curl 活验 + 有免费层才进 registry。2026-12-21 已据此新增 Aion Labs / Gonka Broker / OpenCode Zen / Pollinations。"
     }
   ]
 }

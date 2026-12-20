@@ -601,5 +601,104 @@
     "key": "注册 longcat.chat/platform（手机/邮箱，国内需实名）→ API Keys 页创建",
     "limits": "LongCat-2.5 限时价：输入 ¥2/M($0.30/M)，缓存命中 ¥0.04/M($0.006/M≈免费)，输出 ¥8/M($1.20/M)；1M 上下文/256K 输出；按量付费需预充值或购 Token 包(30天有效)；现行官方文档无每日免费额度（社区：2026-03 曾有 5500万/日，2026-06 起称已调整），以官网为准",
     "notes": "美团(三快)官方，主体可信；OpenAI+Anthropic 双格式（Anthropic base=https://api.longcat.chat/anthropic）；北京直连 2026-12-07 实测存活(401=需key)；缓存命中价为常规1/50，长上下文稳定场景性价比极高"
+  },
+  {
+    "id": "aion_labs",
+    "layer": "llm_free",
+    "name": "Aion Labs",
+    "api": "api.aionlabs.ai/v1",
+    "key": "注册 aionlabs.ai（免信用卡，卡验证不扣费）→ 控制台 API Keys",
+    "limits": "免费档 $0：20,000 tokens/日，6 个模型全可用（Aion 3.5 / 3.5-mini / 3.0 / 3.0-mini / 2.0 / RP-1.0）；充值后按 token 计费可解除日上限；Aion 3.5 $3/M 输入、3.5-mini $0.70/M",
+    "notes": "2026-12-21 实测 /v1/models 返回 6 个模型；OpenAI 兼容，支持 function calling；小厂商无 SLA，额度以官网为准"
+  },
+  {
+    "id": "gonka_broker",
+    "layer": "llm_free",
+    "name": "Gonka Broker",
+    "api": "proxy.gonkabroker.com/v1",
+    "key": "注册 app.gonkabroker.com/signup 取 API key",
+    "limits": "4 个免费模型：GLM-5.3-Flash / DeepSeek-V4-Flash-0731（均 400K ctx）/ MiniMax-M2.7（200K）等，约 1M tokens/月共享；免费资格与额度随时可能调整",
+    "notes": "2026-12-21 实测 proxy.gonkabroker.com/v1/models 返回 200；支持 streaming / function calling / vision；社区型免费池，稳定性看官网"
+  },
+  {
+    "id": "pollinations_text",
+    "layer": "llm_free",
+    "name": "Pollinations 文本 API（匿名免费层）",
+    "api": "text.pollinations.ai/openai",
+    "key": "匿名即可调用（可选注册领 key）",
+    "limits": "匿名 tier 免费（当前 openai-fast→gpt-6-luna-classic）；速率限制以官网为准",
+    "notes": "2026-12-21 实测匿名 chat/completions 正常返回内容；MIT 开源可自建，付费版走 gen.pollinations.ai（需 key）"
+  },
+  {
+    "id": "opencode_zen",
+    "layer": "llm_free",
+    "name": "OpenCode Zen（限时免费模型池）",
+    "api": "opencode.ai/zen/v1",
+    "key": "注册 opencode.ai/auth → 控制台建 API key（免卡）",
+    "limits": "20 个限时免费模型（mimo-v2.6-flash-free / deepseek-v4.1-flash-free / hy4-flash-free / nemotron-3.5-lightning-free / big-pickle 等），各带独立日/请求上限；付费模型按量",
+    "notes": "2026-12-21 实测 /zen/v1/models 返回 144 个模型（无 key 可列）；官方说明免费 chat 模型需在 OpenCode 客户端内使用，其他客户端需 Go 订阅；部分模型零保留不用于训练"
+  },
+  {
+    "id": "pollinations_img",
+    "layer": "image_free",
+    "name": "Pollinations 免费生图（无需 Key）",
+    "api": "image.pollinations.ai/prompt/{prompt}?width=&height=",
+    "key": "无需 key / 无需账号",
+    "limits": "经典免费档：每 IP 45 秒 1 张，出图限制在 768×768 区域内按比例缩放，sana 模型；付费版 gen.pollinations.ai/image 需 key",
+    "notes": "2026-12-21 实测 256×256 请求返回正常 JPEG；MIT 开源可自建"
+  },
+  {
+    "id": "uiuiapi",
+    "layer": "llm_value",
+    "name": "UIUIAPI（官方转发折扣聚合）",
+    "api": "api1.uiuiapi.com/api/pricing（主站 api.uiuihao.com）",
+    "key": "注册充值后建 key（支付宝 / 微信）",
+    "limits": "官方渠道转发，额度 3.7 CNY = 1 USD（≈官网价 49.3%）；163 个模型公开价，最低分组倍率 0.5（🔥 SSSvip特惠），按量计费",
+    "notes": "2026-12-21 实测 api1.uiuiapi.com/api/pricing 返回 200（new-api 结构）；主副站数据不互通，支持发票；无 SLA，额度长期有效"
+  },
+  {
+    "id": "aimlapi",
+    "layer": "llm_value",
+    "name": "AIMLAPI（多模型聚合 + 免费试用档）",
+    "api": "api.aimlapi.com/api/v1",
+    "key": "注册 aimlapi.com → app/sign-up 取 key",
+    "limits": "1484 个模型（2026-12-21 实测 /api/v1/models）；官网设免费模型档（GPT-6.2 / Claude Fable / Gemini 4 / DeepSeek V4.1 free）与免卡 playground；预付 $20 起，支持加密货币",
+    "notes": "聚合型（多上游）+ 自身托管开源模型；免费额度数量与规则随官网调整"
+  },
+  {
+    "id": "atlas_cloud",
+    "layer": "llm_value",
+    "name": "Atlas Cloud（多模态聚合 + Coding Plan）",
+    "api": "api.atlascloud.ai/v1",
+    "key": "注册 atlascloud.ai → 控制台建 key",
+    "limits": "Coding Plan $10/月起（16.5M points/周，含 Claude Code / Cursor / Codex / Cline / OpenCode，DeepSeek / GLM / Kimi / MiniMax 可用）；按量价=官网价，606 个模型价目公开；图像/视频常有阶段性 giveback 折扣（Nano Banana 3 -50%、Kling V4 -42% 等）",
+    "notes": "2026-12-21 实测官网 200，/v1/models 无 key 返回 401（正常）；多模态聚合（图像/视频/音频/3D），非免费层，按性价比档收录"
+  },
+  {
+    "id": "nano_gpt",
+    "layer": "llm_value",
+    "name": "NanoGPT（聚合 + 订阅含 API 额度）",
+    "api": "api.nano-gpt.com/api/v1",
+    "key": "注册 nano-gpt.com → 设置页创建 API key（Bearer 或 x-api-key）",
+    "limits": "PRO $12/月起：含 60M input tokens/周（每周一 00:00 UTC 重置，输出免费）、4 个生图模型 100 张/日，Web 与 API 同享；按量 $0.10(crypto)/$1(card) 起充，1327 个文本/图像/视频/3D/音频模型",
+    "notes": "2026-12-21 实测官网与 API 文档页均 200；GLM/DeepSeek/Kimi/MiniMax/Qwen 开源模型含在订阅内；闭源模型/视频/语音按 balance 计费"
+  },
+  {
+    "id": "rcouyi_no1api",
+    "layer": "llm_value",
+    "name": "No.1-API（多线路聚合中转）",
+    "api": "api.rcouyi.com（主站）+ hk/us/sg/jp 等 7 条线路（控制台取当前 API 地址）",
+    "key": "注册 platform.rcouyi.com → 控制台创建令牌（支付宝 / 微信）",
+    "limits": "官方价 USD 定价汇率 6.7 CNY/USD，tier 档 0.75x（普通档 1x）；按量计费，无免费层（充值后用）",
+    "notes": "2026-12-21 实测 api.rcouyi.com 直连超时、代理可达 200，/api/status 返回 200（usd_pricing.tier=[0.75,1]），/v1/models 401=需 key；new-api 结构、多线路自建 CDN，运营主体注册状态未知"
+  },
+  {
+    "id": "closeai",
+    "layer": "llm_value",
+    "name": "CloseAI（官方转发 + 对公发票）",
+    "api": "api.openai-proxy.org/v1",
+    "key": "注册 closeai-asia.com → 充值后建 key（支付宝 / 微信 / 对公）",
+    "limits": "官方转发倍率：研发套餐 1.25x（累计充值 ¥5000 激活）、大客户 1.1x（¥10000）、商务套餐 1.5x + 最高 5% 消费返现；无免费层",
+    "notes": "2026-12-21 实测官网 /pricing 与文档 200、api.openai-proxy.org/v1/models 401=需 key；宣称 100% 官方通道、支持开票与自动重试；注册主体公开可查"
   }
 ]
