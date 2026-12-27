@@ -700,5 +700,68 @@
     "key": "注册 closeai-asia.com → 充值后建 key（支付宝 / 微信 / 对公）",
     "limits": "官方转发倍率：研发套餐 1.25x（累计充值 ¥5000 激活）、大客户 1.1x（¥10000）、商务套餐 1.5x + 最高 5% 消费返现；无免费层",
     "notes": "2026-12-21 实测官网 /pricing 与文档 200、api.openai-proxy.org/v1/models 401=需 key；宣称 100% 官方通道、支持开票与自动重试；注册主体公开可查"
+  },
+  {
+    "id": "amd_radeon",
+    "layer": "llm_free",
+    "name": "AMD Radeon Cloud（Token Factory 免费模型池）",
+    "api": "developer.amd.com.cn/radeon/api/v1",
+    "key": "注册 AMD AI 开发者计划（免费）→ Radeon Cloud → Token Factory → 复制 Public Free Model API key",
+    "limits": "每日 $10 等值免费额度（按模型折算约 1000 万–1.1 亿 token），每日重置；公共免费模型 5 个：DeepSeek-V4-Flash-0731 / DeepSeek-V4-Flash-Vision-Exp / Qwen3.8-Flash-Next / MiniCPM-V46 / MiniCPM5-1B",
+    "notes": "2026-12-28 实测：developer.amd.com.cn 200，/radeon/api/v1/models 无 key 返回 401=需 key（存活）；国内可直连；OpenAI 兼容；DeepSeek V4 Flash 1M 上下文；专享模型 API 走积分另计，不含在免费池"
+  },
+  {
+    "id": "ollama_cloud",
+    "layer": "llm_free",
+    "name": "Ollama Cloud（云端模型 API）",
+    "api": "api.ollama.com/v1",
+    "key": "注册 ollama.com → Settings → API keys",
+    "limits": "Pay-as-you-go $0 起（本地跑不花钱）；云模型按 token 计费（gpt-oss:120b $0.15/M、deepseek-v4.1-flash $0.30/M、非高峰时段半价）；社区发布的 Free edition 云模型（如 treyleo16/kimi-k3）可免费调用；Pro $16.67/月含 $60 额度",
+    "notes": "2026-12-28 实测 api.ollama.com/v1/models 200 返回 30 个云模型；官方零数据留存、不用于训练；3 并发；非 OpenAI 格式错误率需注意（另有 OpenAI 兼容端点 /v1）"
+  },
+  {
+    "id": "ai21",
+    "layer": "llm_free",
+    "name": "AI21 Labs（Jamba）",
+    "api": "api.ai21.com/studio/v1",
+    "key": "注册 studio.ai21.com → Account → API key",
+    "limits": "新账号 $10 额度，3 个月有效；Jamba Mini 2 / Jamba Large 1.6；256K 上下文（试用额度型，非常态免费层）",
+    "notes": "2026-12-28 实测 api.ai21.com/studio/v1/models 200（列表已空，模型 id 以控制台为准）；OpenAI 兼容；免信用卡"
+  },
+  {
+    "id": "nscale",
+    "layer": "llm_free",
+    "name": "Nscale（欧洲 GPU 推理）",
+    "api": "inference.api.nscale.com/v1",
+    "key": "注册 console.nscale.com → API key",
+    "limits": "新账号 $5 起步额度，之后按量计费；128K 上下文；无公开 RPM（试用额度型）",
+    "notes": "2026-12-28 实测 inference.api.nscale.com/v1/models 401=需 key（存活）；OpenAI 兼容；EU 托管；免信用卡可领额度"
+  },
+  {
+    "id": "ai_horde",
+    "layer": "image_free",
+    "name": "AI Horde / Stable Horde（众包免费生图/生文）",
+    "api": "aihorde.net/api/v2/generate/async",
+    "key": "匿名可用（apikey=0000000000）；注册可攒 kudos 提优先级",
+    "limits": "完全免费（志愿 GPU 众包）；匿名请求需排队（ETA 常 10–40 秒），kudos 决定优先级；图像/文本双通道",
+    "notes": "2026-12-28 实测 /api/v2/status/models 200（图像/文本模型表）+ 匿名 async 提交返回 202；非 OpenAI 协议，需轮询 /check/{id} 取结果"
+  },
+  {
+    "id": "ourtoken",
+    "layer": "llm_value",
+    "name": "OurToken（统一 LLM API，多厂商折扣）",
+    "api": "api.ourtoken.ai/v1",
+    "key": "注册 ourtoken.ai → API keys",
+    "limits": "官方价 20%（OpenAI 系）/40%（Claude 系）折扣，按量计费；无免费层；支持缓存读写计价",
+    "notes": "2026-12-28 实测 ourtoken.ai 200、api.ourtoken.ai/v1/models 无 key 401=需 key（存活）；注册主体公开可查；官网宣称支持 Claude Code / Codex"
+  },
+  {
+    "id": "xiu_router",
+    "layer": "llm_value",
+    "name": "XiuRouter / XiuAI（多厂商折扣路由）",
+    "api": "router.xiu.ai/v1",
+    "key": "注册 xiu.ai → Console → Keys",
+    "limits": "官方价 39%–93% 折扣按量计费（GPT/Claude/Gemini/DeepSeek/GLM/Kimi/Qwen）；无免费层；另提供 uncensored 变体",
+    "notes": "2026-12-28 实测 router.xiu.ai 200、/v1/models 401=需 key（存活）；注册主体可查；官网称不使用对话数据训练"
   }
 ]

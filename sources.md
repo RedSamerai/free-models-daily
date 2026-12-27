@@ -49,7 +49,10 @@
 | Gonka Broker | app.gonkabroker.com <br>proxy.gonkabroker.com/v1/models | 4 个免费模型（GLM-5.3-Flash / DeepSeek-V4-Flash / MiniMax-M2.7），约 1M tokens/月 | ✅ 2026-12-21 |
 | Pollinations 文本 API | text.pollinations.ai/openai <br>gen.pollinations.ai/docs | 匿名免费层（当前 openai-fast）；MIT 开源可自建 | ✅ 2026-12-21 |
 | OpenCode Zen | opencode.ai/auth <br>opencode.ai/zen/v1/models | 20 个限时免费模型（含 *-free 后缀）；官方注明免费 chat 模型需在 OpenCode 内用 | ✅ 2026-12-21 |
-| Ollama Cloud | ollama.com/settings/keys <br>ollama.com/v1/models | 云端模型按量付费（$0 档仅本地跑）；免费额度以官网为准 | ◻ |
+| Ollama Cloud | api.ollama.com/v1/models <br>ollama.com/pricing | 云模型按 token 计费（gpt-oss:120b $0.15/M，非高峰半价）；社区 Free edition 云模型可免费跑；Pro $16.67/月含 $60 额度 | ✅ 2026-12-28 |
+| AMD Radeon Cloud（Token Factory） | developer.amd.com.cn/radeon/tokenfactory <br>developer.amd.com.cn/radeon/api/v1/models | 每日 $10 等值免费额度（5 个公共免费模型，DeepSeek V4 Flash 1M ctx）；国内可直连 | ✅ 2026-12-28 |
+| AI21 Labs（Jamba） | studio.ai21.com/account/api-key <br>api.ai21.com/studio/v1/models | 新账号 $10 额度 3 个月；Jamba Mini 2 / Large 1.6；256K ctx | ✅ 2026-12-28 |
+| Nscale | console.nscale.com <br>inference.api.nscale.com/v1/models | 新账号 $5 起步额度后按量；128K ctx；EU 托管 | ✅ 2026-12-28 |
 | 讯飞星火 | open-platform.xfyun.cn | 每模型 20万 token；国内直连 | ✅ |
 | 火山方舟（豆包） | volcengine.com/ark | 每模型 50万 token 免费 | ◻ |
 | 百度千帆 | cloud.baidu.com/qianfan | 新用户 100万/模型；国内直连 | ◻ |
@@ -88,6 +91,7 @@
 | GPT Image / DALL-E | OpenAI 官方 API | 免费额度小 | ◻ |
 | Leonardo / Ideogram / Krea / Recraft | 各自官网 | 免费每日额度；需代理 | ◻ |
 | Pollinations 免费生图 | image.pollinations.ai/prompt/{prompt} | 无需 key；每 IP 45 秒 1 张、≤768×768；MIT 开源 | ✅ 2026-12-21 |
+| AI Horde / Stable Horde | aihorde.net/api/v2/status/models <br>/api/v2/generate/async | 众包志愿 GPU 完全免费；匿名 key 0000000000；需排队 ETA 10–40s；图像+文本双通道 | ✅ 2026-12-28 |
 
 ### 高性价比生视频（video-value）
 > 直接列模型 + 记录单秒/单片价供排序，不做"≈顶配 90%"对比标注。
@@ -129,6 +133,8 @@
 | NanoGPT | nano-gpt.com <br>api.nano-gpt.com/api/v1 | PRO $12/月含 60M input tokens/周 + 100 图/日（Web 与 API 同享）；按量 $0.10 起 | ✅ 2026-12-21 |
 | No.1-API | api.rcouyi.com <br>platform.rcouyi.com | USD 定价汇率 6.7，tier 0.75x/1x；7 条线路自建 CDN；无免费层 | ✅ 2026-12-21 |
 | CloseAI | closeai-asia.com <br>api.openai-proxy.org/v1/models | 官方转发 1.1x~1.5x 倍率 + 消费返现；支持对公开票；无免费层 | ✅ 2026-12-21 |
+| OurToken | ourtoken.ai <br>api.ourtoken.ai/v1/models | 官方价 20%（OpenAI 系）/40%（Claude 系）折扣；注册主体可查；支持 Claude Code/Codex | ✅ 2026-12-28 |
+| XiuRouter / XiuAI | xiu.ai <br>router.xiu.ai/v1/models | 官方价 39%–93% 折扣；含 uncensored 变体；称不训练对话数据 | ✅ 2026-12-28 |
 
 ### 开源可本地（oss-local）
 | 源 | 抓什么 | 状态 |
@@ -164,7 +170,11 @@
 3. HF 当日 trending 新模型 → 判所属厂商/开源 org。
 4. 官方 changelog 命中"停服/涨价/新免费" → daily 新闻块。
 5. web_search 兜底（默认每周 1 次：free LLM API free tier 当月 / free AI video generation API 当月）→ 命中先活抓官网确认才进 registry。
-6. 命中 → 追加到 §B/§C + 当天日报标 新。
+6. itsfree.ai 免费档索引（人工维护的免费层目录，25 provider / 463 免费模型，逐 provider 页给 base_url + 限额 + 免卡要求）→ 2026-12-28 首次纳为发现源，只收其中能实抓活验的。
+7. awesome-ai-api-proxy providers.yaml 每周 diff：type=aggregator/official-relay + status=active + entity_registered=true + 有独立公网域名 → 活验后进 llm-value。
+   - 2026-12-28 实拉 diff：新增可收 = OurToken（aggregator/active/entity=true）、XiuRouter（aggregator/active/entity=true）→ 已录 llm-value。
+   - 剔除：RouteScope（DNS 解析失败）、Tokens Forge（超时）、其余 type=reverse/mixed 或 status=unverified 且 entity_registered 未知（个人账号池中转站）。
+7. 命中 → 追加到 §B/§C + 当天日报标 新。
 
 ---
 

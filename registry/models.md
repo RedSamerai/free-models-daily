@@ -1,6 +1,6 @@
 # 模型 API 注册表（living index）
 
-_as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 / 备注_
+_as-of: 2026-12-28 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 / 备注_
 
 
 ## 免费 LLM API / Free LLM API
@@ -33,77 +33,77 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 限额/额度：免费层：Gemini Flash/Flash-Lite，RPM 5–15，部分模型每日上限
 - 备注：免费层数据可用于训练；部分地区需代理；免信用卡
 - EN: Google Gemini (AI Studio) | aistudio.google.com/app/apikey
-  Key: Register Google account -> AI Studio -> Get API key | Limits: Free tier: Gemini Flash/Flash-Lite, 5-15 RPM, daily limits for some models | Notes: Free tier data may be used for training; no credit card required
+  Key: Register Google account -> AI Studio -> Get API key | Limits: Free tier: Gemini Flash/Flash-Lite, 5-15 RPM, daily limits for some models | Notes: Free tier data may be used for training; credit card not required
 ### Groq
 - 官方接入：console.groq.com/keys
 - 获取 Key：Groq 控制台 → Keys → 新建
 - 限额/额度：免费层：30 RPM / 1000 次/日（gpt-oss-120b）
 - 备注：速度最快（LPU）；免信用卡；商用可用
 - EN: Groq | console.groq.com/keys
-  Key: Groq Console -> Keys -> Create new | Limits: Free tier: 30 RPM / 1000 requests/day (gpt-oss-120b) | Notes: Fastest speed (LPU); no credit card required; commercial use allowed
+  Key: Groq Console -> Keys -> Create new | Limits: Free tier: 30 RPM / 1000 requests/day (gpt-oss-120b) | Notes: Fastest speed (LPU); credit card not required; commercially usable
 ### 智谱 Z.ai / GLM
 - 官方接入：open.bigmodel.cn
 - 获取 Key：注册 → 用户中心 → API keys
 - 限额/额度：GLM-4.7-Flash 免费，1 并发；新用户 2000万 token 体验包
 - 备注：国内可直连；chat API 免实名（Batch 需实名）；国际站 api.z.ai
 - EN: Zhipu Z.ai / GLM | open.bigmodel.cn
-  Key: Register -> User Center -> API keys | Limits: GLM-4.7-Flash free, 1 concurrency; 20M token trial pack for new users | Notes: Chat API does not require identity verification (Batch does); international site at api.z.ai
+  Key: Register -> User Center -> API keys | Limits: GLM-4.7-Flash free, 1 concurrent request; new users get 20 million token trial pack | Notes: International site: api.z.ai
 ### 硅基流动 SiliconFlow
 - 官方接入：cloud.siliconflow.cn
 - 获取 Key：注册 → 账号 → API 密钥
 - 限额/额度：新用户 2000万 token；部分开源模型永久免费
 - 备注：国内可直连；免费模型需实名认证；响应快
 - EN: SiliconFlow | cloud.siliconflow.cn
-  Key: Register -> Account -> API Keys | Limits: 20M tokens for new users; some open-source models permanently free | Notes: Identity verification required for free models; fast response
+  Key: Register -> Account -> API Key | Limits: New users get 20 million tokens; some open-source models are permanently free | Notes: Fast response
 ### 阿里百炼（通义）
 - 官方接入：bailian.console.aliyun.com
 - 获取 Key：开通百炼 → 授权 → 新建 API key
 - 限额/额度：新用户每模型约 100万 token，90 天有效
 - 备注：国内可直连；模型最全（Qwen + 第三方）
 - EN: Alibaba Bailian (Tongyi) | bailian.console.aliyun.com
-  Key: Activate Bailian -> Authorize -> Create API key | Limits: New users get approx. 1M tokens per model, valid for 90 days | Notes: Most comprehensive model selection (Qwen + third-party)
+  Key: Activate Bailian -> Authorize -> Create new API key | Limits: New users get approx. 1 million tokens per model, valid for 90 days | Notes: Largest model catalog (Qwen + third-party)
 ### OpenRouter（免费池）
 - 官方接入：openrouter.ai/keys
 - 获取 Key：注册 → Keys → 新建（单 key 多模型）
 - 限额/额度：:free 模型 20 RPM / 50 次/日；充 10 美元后 1000 次/日
 - 备注：免信用卡；自动路由多厂商；免费模型每日轮换（脚本实抓）
 - EN: OpenRouter (Free Pool) | openrouter.ai/keys
-  Key: Register -> Keys -> Create (single key for multiple models) | Limits: :free models 20 RPM / 50 requests/day; 1000 requests/day after $10 credit | Notes: No credit card required; automatic routing across providers; free models rotate daily
+  Key: Register -> Keys -> Create new (single key for multiple models) | Limits: :free models 20 RPM / 50 requests/day; 1000 requests/day after $10 credit | Notes: Credit card not required; auto-routes across multiple providers; free models rotate daily
 ### Mistral（La Plateforme）
 - 官方接入：console.mistral.ai
 - 获取 Key：注册 → API keys
 - 限额/额度：免费模式（Experiment）：约 1B token/月，限流看后台
 - 备注：API 数据不用于训练；免信用卡
 - EN: Mistral (La Plateforme) | console.mistral.ai
-  Key: Register -> API keys | Limits: Free mode (Experiment): approx. 1B tokens/month, rate limits via dashboard | Notes: API data not used for training; no credit card required
+  Key: Register -> API keys | Limits: Free mode (Experiment): approx. 1B tokens/month, rate limits depend on dashboard | Notes: API data not used for training; credit card not required
 ### Cerebras
 - 官方接入：cloud.cerebras.ai
 - 获取 Key：注册 → 加一次支付方式 → 免费 credit
 - 限额/额度：$5 试用 credit，30 天过期；吞吐极高
 - 备注：需加卡（仅试用）
 - EN: Cerebras | cloud.cerebras.ai
-  Key: Register -> Add payment method -> Free credit | Limits: $5 trial credit, expires in 30 days; extremely high throughput | Notes: Credit card required (for trial only)
+  Key: Register -> Add payment method -> Free credit | Limits: $5 trial credit, expires in 30 days; extremely high throughput | Notes: Payment card required (trial only)
 ### NVIDIA NIM
 - 官方接入：build.nvidia.com
 - 获取 Key：注册 NVIDIA Developer 计划 → 领 NIM key
 - 限额/额度：100+ 开源模型，限流按模型动态（无公开表）
 - 备注：原型/研究用；生产需 NVIDIA AI Enterprise 授权
 - EN: NVIDIA NIM | build.nvidia.com
-  Key: Register for NVIDIA Developer Program -> Claim NIM key | Limits: 100+ open-source models, dynamic rate limits per model (no public table) | Notes: For prototyping/research; production use requires NVIDIA AI Enterprise license
+  Key: Register for NVIDIA Developer Program -> Get NIM key | Limits: 100+ open-source models, rate limits dynamic per model (no public table) | Notes: For prototyping/research; production requires NVIDIA AI Enterprise license
 ### Together AI
 - 官方接入：api.together.ai
 - 获取 Key：注册 → Settings → API keys
 - 限额/额度：免费额度常变动（多为小额试用）
 - 备注：开源模型托管便宜档
 - EN: Together AI | api.together.ai
-  Key: Register -> Settings -> API keys | Limits: Free credits vary (usually small trial amounts) | Notes: Low-cost hosting for open-source models
+  Key: Register -> Settings -> API keys | Limits: Free quota varies frequently (usually small trial amounts) | Notes: Cost-effective hosting for open-source models
 ### AGNES AI Hub
 - 官方接入：apihub.agnes-ai.com/v1
 - 获取 Key：注册 agnes-ai.com → 领 API key
 - 限额/额度：免费层含 agnes-flash 系列（具体免费模型/额度以官网为准）
 - 备注：国内可直连；本日报的 EN 翻译引擎即 agnes-3.0-flash（同源）
 - EN: AGNES AI Hub | apihub.agnes-ai.com/v1
-  Key: Register at agnes-ai.com -> Claim API key | Limits: Free tier includes agnes-flash series (specific models/limits subject to official website) | Notes: AGNES-3.0-flash is the translation engine for this report
+  Key: Register on agnes-ai.com -> Get API key | Limits: Free tier includes agnes-flash series (specific free models/quotas subject to official site) | Notes: EN translation engine for this report is agnes-3.0-flash (same source)
 ### 科大讯飞星火
 - 官方接入：open-platform.xfyun.cn
 - 获取 Key：注册 → 控制台 → 申请 APIKey
@@ -117,125 +117,153 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 限额/额度：免费推理额度（按模型、限额小；以官网为准）
 - 备注：需代理；大量开源模型可在线推理；免信用卡
 - EN: Hugging Face Inference (Free Tier) | huggingface.co/settings/tokens
-  Key: Register HF -> Settings -> Access tokens | Limits: Free inference quota (per model, low limits; subject to official website) | Notes: Large library of open-source models for online inference; no credit card required
+  Key: Register HF -> Settings -> Access tokens | Limits: Free inference quota (by model, low limits; subject to official site) | Notes: Many open-source models available for online inference; credit card not required
 ### SambaNova Cloud
 - 官方接入：cloud.sambanova.ai
 - 获取 Key：注册 → API keys
 - 限额/额度：部分开源模型免费档（推理极快）；以官网为准
 - 备注：需代理
 - EN: SambaNova Cloud | cloud.sambanova.ai
-  Key: Register -> API keys | Limits: Free tier for some open-source models (extremely fast inference); subject to official website | Notes: 
+  Key: Register -> API keys | Limits: Some open-source models have free tier (extremely fast inference); subject to official site | Notes: 
 ### xAI Grok
 - 官方接入：console.x.ai
 - 获取 Key：注册 xAI 控制台 → API key
 - 限额/额度：免费层现状以官网为准（曾开放免费档）
 - 备注：需代理
 - EN: xAI Grok | console.x.ai
-  Key: Register xAI Console -> API key | Limits: Free tier status subject to official website (was previously available) | Notes: 
+  Key: Register xAI Console -> API key | Limits: Free tier status subject to official site (previously offered free tier) | Notes: 
 ### DeepSeek
 - 官方接入：platform.deepseek.com
 - 获取 Key：注册 → API keys
 - 限额/额度：极低价格；部分模型免费/赠送额度以官网为准
 - 备注：国内可直连；便宜档主力
 - EN: DeepSeek | platform.deepseek.com
-  Key: Register -> API keys | Limits: Extremely low pricing; some models free/granted quota subject to official website | Notes: Primary low-cost option
+  Key: Register -> API keys | Limits: Extremely low prices; some models free/granted quota subject to official site | Notes: Main low-cost option
 ### Cohere
 - 官方接入：dashboard.cohere.com
 - 获取 Key：注册 → API keys
 - 限额/额度：免费试用额度（Chat/Rerank/Embed，以官网为准）
 - 备注：需代理；长上下文强
 - EN: Cohere | dashboard.cohere.com
-  Key: Register -> API keys | Limits: Free trial quota (Chat/Rerank/Embed, subject to official website) | Notes: Strong long-context support
+  Key: Register -> API keys | Limits: Free trial quota (Chat/Rerank/Embed, subject to official site) | Notes: Strong long context
 ### Unorouter（开源 LLM 聚合）
 - 官方接入：api.unorouter.com/v1
 - 获取 Key：注册 unorouter.com → API key
 - 限额/额度：160+ 个 :free 模型；免费 1 req/min/模型；以官网为准
 - 备注：北京可直连；OpenAI 兼容、单 key 路由多上游；全栈开源可审计
 - EN: Unorouter (Open-source LLM Aggregator) | api.unorouter.com/v1
-  Key: Register at unorouter.com -> API key | Limits: 160+ :free models; free 1 req/min per model; subject to official website | Notes: OpenAI compatible; single key routes multiple upstreams; fully open-source and auditable
+  Key: Register on unorouter.com -> API key | Limits: 160+ :free models; 1 free req/min/model; subject to official site | Notes: OpenAI compatible, single key routes multiple upstreams; fully open-source and auditable
 ### Cloudflare Workers AI / AI Gateway
 - 官方接入：dash.cloudflare.com
 - 获取 Key：Cloudflare 账号 → API token
 - 限额/额度：免费层含额度（限流以官网为准）
 - 备注：需代理；免信用卡；边缘推理
 - EN: Cloudflare Workers AI / AI Gateway | dash.cloudflare.com
-  Key: Cloudflare account -> API token | Limits: Free tier includes quota (rate limits subject to official website) | Notes: No credit card required; edge inference
+  Key: Cloudflare account -> API token | Limits: Free tier includes quota (rate limits subject to official site) | Notes: Credit card not required; edge inference
 ### GitHub Models
 - 官方接入：models.github.ai
 - 获取 Key：GitHub 账号 → 免费 token
 - 限额/额度：开源模型免费调用（限额/并发以官网为准）
 - 备注：需代理；免信用卡
 - EN: GitHub Models | models.github.ai
-  Key: GitHub account -> Free token | Limits: Free calls for open-source models (limits/concurrency subject to official website) | Notes: No credit card required
+  Key: GitHub account -> Free token | Limits: Free calls for open-source models (limits/concurrency subject to official site) | Notes: Credit card not required
 ### Requesty
 - 官方接入：requesty.ai
 - 获取 Key：注册 → API key
 - 限额/额度：免费模型约 200 req/日（以官网为准）
 - 备注：需代理；免信用卡；多模型路由
 - EN: Requesty | requesty.ai
-  Key: Register -> API key | Limits: Free models approx. 200 req/day (subject to official website) | Notes: No credit card required; multi-model routing
+  Key: Register -> API key | Limits: Approx. 200 free model requests/day (subject to official site) | Notes: Credit card not required; multi-model routing
 ### Kilo Code（kilo-auto/free）
 - 官方接入：kilo.ai
 - 获取 Key：注册（部分免 key）
 - 限额/额度：free 池自动路由（限额以官网为准）
 - 备注：需代理；免信用卡
 - EN: Kilo Code (kilo-auto/free) | kilo.ai
-  Key: Register (some models key-free) | Limits: Free pool auto-routing (limits subject to official website) | Notes: No credit card required
+  Key: Register (some models key-free) | Limits: Free pool auto-routing (limits subject to official site) | Notes: Credit card not required
 ### NovAI
 - 官方接入：aiapi-pro.com
 - 获取 Key：注册 aiapi-pro.com → API key
 - 限额/额度：5 个模型免费：glm-4.7-flash/glm-4.6v-flash/glm-4.1v-thinking-flash/cogview-3-flash(图)/cogvideox-flash(视频)；每日上限以官网为准
 - 备注：北京可直连；OpenAI 兼容；聚合中国前沿模型（DeepSeek/Qwen/GLM/Kimi等）；免费层实验确认可调用
 - EN: NovAI | aiapi-pro.com
-  Key: Register at aiapi-pro.com -> API key | Limits: 5 free models: glm-4.7-flash/glm-4.6v-flash/glm-4.1v-thinking-flash/cogview-3-flash (image)/cogvideox-flash (video); daily limits subject to official website | Notes: OpenAI compatible; aggregates advanced models; free tier availability confirmed in experiments
+  Key: Register on aiapi-pro.com -> API key | Limits: 5 free models: glm-4.7-flash/glm-4.6v-flash/glm-4.1v-thinking-flash/cogview-3-flash (image)/cogvideox-flash (video); daily limits subject to official site | Notes: OpenAI compatible; aggregates advanced Chinese models (DeepSeek/Qwen/GLM/Kimi etc.); free tier confirmed callable via experiment
 ### LLM7.io
 - 官方接入：token.llm7.io
 - 获取 Key：注册 → 领 token
 - 限额/额度：API 网关免费层（以官网为准）
 - 备注：需代理
 - EN: LLM7.io | token.llm7.io
-  Key: Register -> Claim token | Limits: API gateway free tier (subject to official website) | Notes: 
+  Key: Register -> Get token | Limits: API gateway free tier (subject to official site) | Notes: 
 ### OVHcloud AI Endpoints
 - 官方接入：ovhcloud.com
 - 获取 Key：匿名即可（部分模型免 key）
 - 限额/额度：免费匿名档 2 RPM/IP/模型（以官网为准）
 - 备注：需代理；EU 托管开源模型；免注册
 - EN: OVHcloud AI Endpoints | ovhcloud.com
-  Key: Anonymous access (some models key-free) | Limits: Free anonymous tier 2 RPM/IP/model (subject to official website) | Notes: EU-hosted open-source models; no registration required
+  Key: Anonymous access (some models key-free) | Limits: Free anonymous tier 2 RPM/IP/model (subject to official site) | Notes: EU-hosted open-source models; no registration required
 ### Aion Labs
 - 官方接入：api.aionlabs.ai/v1
 - 获取 Key：注册 aionlabs.ai（免信用卡，卡验证不扣费）→ 控制台 API Keys
 - 限额/额度：免费档 $0：20,000 tokens/日，6 个模型全可用（Aion 3.5 / 3.5-mini / 3.0 / 3.0-mini / 2.0 / RP-1.0）；充值后按 token 计费可解除日上限；Aion 3.5 $3/M 输入、3.5-mini $0.70/M
 - 备注：2026-12-21 实测 /v1/models 返回 6 个模型；OpenAI 兼容，支持 function calling；小厂商无 SLA，额度以官网为准
 - EN: Aion Labs | api.aionlabs.ai/v1
-  Key: Register at aionlabs.ai (no credit card) -> Console API Keys | Limits: Free tier $0: 20,000 tokens/day, 6 models available (Aion 3.5 / 3.5-mini / 3.0 / 3.0-mini / 2.0 / RP-1.0); pay-as-you-go after top-up removes daily limit; Aion 3.5 $3/M input, 3.5-mini $0.70/M | Notes: OpenAI compatible, supports function calling; small vendor, no SLA, quota subject to official website
+  Key: Register on aionlabs.ai (no credit card, card verification no charge) -> Console API Keys | Limits: Free tier $0: 20,000 tokens/day, all 6 models available (Aion 3.5 / 3.5-mini / 3.0 / 3.0-mini / 2.0 / RP-1.0); pay-per-token to remove daily limit after charging; Aion 3.5 $3/M input, 3.5-mini $0.70/M | Notes: OpenAI compatible, supports function calling; small vendor no SLA, quotas subject to official site
 ### Gonka Broker
 - 官方接入：proxy.gonkabroker.com/v1
 - 获取 Key：注册 app.gonkabroker.com/signup 取 API key
 - 限额/额度：4 个免费模型：GLM-5.3-Flash / DeepSeek-V4-Flash-0731（均 400K ctx）/ MiniMax-M2.7（200K）等，约 1M tokens/月共享；免费资格与额度随时可能调整
 - 备注：2026-12-21 实测 proxy.gonkabroker.com/v1/models 返回 200；支持 streaming / function calling / vision；社区型免费池，稳定性看官网
 - EN: Gonka Broker | proxy.gonkabroker.com/v1
-  Key: Register at app.gonkabroker.com/signup to get API key | Limits: 4 free models: GLM-5.3-Flash / DeepSeek-V4-Flash-0731 (both 400K ctx) / MiniMax-M2.7 (200K) etc., approx. 1M tokens/month shared; eligibility and quota may change anytime | Notes: Supports streaming / function calling / vision; community free pool, stability subject to official website
+  Key: Register on app.gonkabroker.com/signup to get API key | Limits: 4 free models: GLM-5.3-Flash / DeepSeek-V4-Flash-0731 (both 400K ctx) / MiniMax-M2.7 (200K) etc., approx. 1M shared tokens/month; free eligibility and quotas subject to change | Notes: Supports streaming / function calling / vision; community free pool, stability depends on official site
 ### Pollinations 文本 API（匿名免费层）
 - 官方接入：text.pollinations.ai/openai
 - 获取 Key：匿名即可调用（可选注册领 key）
 - 限额/额度：匿名 tier 免费（当前 openai-fast→gpt-6-luna-classic）；速率限制以官网为准
 - 备注：2026-12-21 实测匿名 chat/completions 正常返回内容；MIT 开源可自建，付费版走 gen.pollinations.ai（需 key）
 - EN: Pollinations Text API (Anonymous Free Tier) | text.pollinations.ai/openai
-  Key: Anonymous access (optional registration for key) | Limits: Anonymous tier free (currently openai-fast->gpt-6-luna-classic); rate limits subject to official website | Notes: MIT open-source, self-hostable; paid version at gen.pollinations.ai (requires key)
+  Key: Anonymous access allowed (optional registration for key) | Limits: Anonymous tier free (currently openai-fast->gpt-6-luna-classic); rate limits subject to official site | Notes: MIT open-source, self-hostable; paid version via gen.pollinations.ai (requires key)
 ### OpenCode Zen（限时免费模型池）
 - 官方接入：opencode.ai/zen/v1
 - 获取 Key：注册 opencode.ai/auth → 控制台建 API key（免卡）
 - 限额/额度：20 个限时免费模型（mimo-v2.6-flash-free / deepseek-v4.1-flash-free / hy4-flash-free / nemotron-3.5-lightning-free / big-pickle 等），各带独立日/请求上限；付费模型按量
 - 备注：2026-12-21 实测 /zen/v1/models 返回 144 个模型（无 key 可列）；官方说明免费 chat 模型需在 OpenCode 客户端内使用，其他客户端需 Go 订阅；部分模型零保留不用于训练
-- EN: OpenCode Zen (Time-limited Free Model Pool) | opencode.ai/zen/v1
-  Key: Register at opencode.ai/auth -> Create API key in Console (no card) | Limits: 20 time-limited free models (mimo-v2.6-flash-free / deepseek-v4.1-flash-free / hy4-flash-free / nemotron-3.5-lightning-free / big-pickle etc.), each with independent daily/request limits; paid models pay-as-you-go | Notes: Free chat models must be used within OpenCode client; other clients require Go subscription; some models have zero-retention for training
+- EN: OpenCode Zen (Limited-time Free Model Pool) | opencode.ai/zen/v1
+  Key: Register on opencode.ai/auth -> Create API key in console (no card) | Limits: 20 limited-time free models (mimo-v2.6-flash-free / deepseek-v4.1-flash-free / hy4-flash-free / nemotron-3.5-lightning-free / big-pickle etc.), each with independent daily/request limits; paid models pay-per-use | Notes: Official docs state free chat models must be used within OpenCode client, other clients require Go subscription; some models zero-retention not used for training
+### AMD Radeon Cloud（Token Factory 免费模型池）
+- 官方接入：developer.amd.com.cn/radeon/api/v1
+- 获取 Key：注册 AMD AI 开发者计划（免费）→ Radeon Cloud → Token Factory → 复制 Public Free Model API key
+- 限额/额度：每日 $10 等值免费额度（按模型折算约 1000 万–1.1 亿 token），每日重置；公共免费模型 5 个：DeepSeek-V4-Flash-0731 / DeepSeek-V4-Flash-Vision-Exp / Qwen3.8-Flash-Next / MiniCPM-V46 / MiniCPM5-1B
+- 备注：2026-12-28 实测：developer.amd.com.cn 200，/radeon/api/v1/models 无 key 返回 401=需 key（存活）；国内可直连；OpenAI 兼容；DeepSeek V4 Flash 1M 上下文；专享模型 API 走积分另计，不含在免费池
+- EN: AMD Radeon Cloud (Token Factory Free Model Pool) | developer.amd.com.cn/radeon/api/v1
+  Key: Register for AMD AI Developer Program (free) -> Radeon Cloud -> Token Factory -> Copy Public Free Model API key | Limits: Daily $10 equivalent free quota (approx. 10M-110M tokens per model), resets daily; 5 public free models: DeepSeek-V4-Flash-0731 / DeepSeek-V4-Flash-Vision-Exp / Qwen3.8-Flash-Next / MiniCPM-V46 / MiniCPM5-1B | Notes: OpenAI compatible; DeepSeek V4 Flash 1M context; exclusive model API via points, not included in free pool
+### Ollama Cloud（云端模型 API）
+- 官方接入：api.ollama.com/v1
+- 获取 Key：注册 ollama.com → Settings → API keys
+- 限额/额度：Pay-as-you-go $0 起（本地跑不花钱）；云模型按 token 计费（gpt-oss:120b $0.15/M、deepseek-v4.1-flash $0.30/M、非高峰时段半价）；社区发布的 Free edition 云模型（如 treyleo16/kimi-k3）可免费调用；Pro $16.67/月含 $60 额度
+- 备注：2026-12-28 实测 api.ollama.com/v1/models 200 返回 30 个云模型；官方零数据留存、不用于训练；3 并发；非 OpenAI 格式错误率需注意（另有 OpenAI 兼容端点 /v1）
+- EN: Ollama Cloud (Cloud Model API) | api.ollama.com/v1
+  Key: Register on ollama.com -> Settings -> API keys | Limits: Pay-as-you-go from $0 (local execution is free); cloud models pay-per-token (gpt-oss:120b $0.15/M, deepseek-v4.1-flash $0.30/M, half price off-peak); community published Free edition cloud models (e.g. treyleo16/kimi-k3) free to call; Pro $16.67/month includes $60 quota | Notes: Official zero data retention, not used for training; 3 concurrent; non-OpenAI format error rates need attention (OpenAI compatible endpoint /v1 available)
+### AI21 Labs（Jamba）
+- 官方接入：api.ai21.com/studio/v1
+- 获取 Key：注册 studio.ai21.com → Account → API key
+- 限额/额度：新账号 $10 额度，3 个月有效；Jamba Mini 2 / Jamba Large 1.6；256K 上下文（试用额度型，非常态免费层）
+- 备注：2026-12-28 实测 api.ai21.com/studio/v1/models 200（列表已空，模型 id 以控制台为准）；OpenAI 兼容；免信用卡
+- EN: AI21 Labs (Jamba) | api.ai21.com/studio/v1
+  Key: Register on studio.ai21.com -> Account -> API key | Limits: $10 quota for new accounts, valid for 3 months; Jamba Mini 2 / Jamba Large 1.6; 256K context (trial quota type, not permanent free tier) | Notes: OpenAI compatible; credit card not required
+### Nscale（欧洲 GPU 推理）
+- 官方接入：inference.api.nscale.com/v1
+- 获取 Key：注册 console.nscale.com → API key
+- 限额/额度：新账号 $5 起步额度，之后按量计费；128K 上下文；无公开 RPM（试用额度型）
+- 备注：2026-12-28 实测 inference.api.nscale.com/v1/models 401=需 key（存活）；OpenAI 兼容；EU 托管；免信用卡可领额度
+- EN: Nscale (European GPU Inference) | inference.api.nscale.com/v1
+  Key: Register on console.nscale.com -> API key | Limits: Starting $5 quota for new accounts, then pay-per-use; 128K context; no public RPM (trial quota type) | Notes: OpenAI compatible; EU hosted; credit card not required for quota
 
 ## 免费生视频 / Free Video Generation
 
 ### 实抓：Hugging Face 最新文生视频模型
 
-- `KittenML/multimodal.cpp-ggufs` (3 👍) [2026-12-11]
+- `KittenML/multimodal.cpp-ggufs` (4 👍) [2026-12-11]
 - `exalandru/Stylus-4B` (4 👍) [2026-12-11]
 - `dc-ai/AnyFlow2-LoRA-Collections` (38 👍) [2026-12-04]
 - `muaaziqbal/AURION` (3 👍) [2026-12-02]
@@ -256,84 +284,84 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 限额/额度：免费 66 分/日（登录发放）；免费 5s/720p 带水印
 - 备注：国内可直连；免费层禁商用；登录需手机号
 - EN: Kuaishou Kling | app.klingai.com
-  Key: Login -> Developer Center -> API key | Limits: 66 free credits/day (awarded upon login); free 5s/720p videos with watermark | Notes: No commercial use on free tier; phone number required for login
+  Key: Login -> Developer Center -> API key | Limits: Free 66 credits/day (awarded upon login); free 5s/720p with watermark | Notes: Free tier prohibits commercial use
 ### MiniMax Hailuo（海螺）
 - 官方接入：hailuoai.video
 - 获取 Key：注册 → 领免费额度 / 官方 API key
 - 限额/额度：每日免费若干条；免费 720p
 - 备注：国内可直连；免费带水印
 - EN: MiniMax Hailuo | hailuoai.video
-  Key: Register -> Claim free credits / Official API key | Limits: Daily free quota; free 720p videos | Notes: Free videos include watermark
+  Key: Register -> Get free quota / official API key | Limits: Several free videos daily; free 720p | Notes: Free tier includes watermark
 ### 字节 即梦 / Dreamina / Seedance
 - 官方接入：jimeng.jianying.com
 - 获取 Key：注册即梦 → 生成；API 走火山方舟
 - 限额/额度：免费每日积分（地域差异，美区约 120/日）
 - 备注：国内可直连；免费带水印；Seedance 走 API 付费
-- EN: ByteDance Jimeng / Dreamina / Seedance | jimeng.jianying.com
-  Key: Register Jimeng -> Generate; API via Volcano Ark | Limits: Daily free credits (regional variations, approx. 120/day in US) | Notes: Free videos include watermark; Seedance available via API for paid use
+- EN: ByteDance Dreamina / Seedance | jimeng.jianying.com
+  Key: Register Dreamina -> Generate; API via Volcano Ark | Limits: Free daily credits (regional differences, approx. 120/day in US region) | Notes: Free tier includes watermark; Seedance via API is paid
 ### 生数 Vidu
 - 官方接入：platform.vidu.com
 - 获取 Key：注册 → 免费额度 / API key
 - 限额/额度：每日免费条数 + 闲时档；带水印
 - 备注：国内可直连；按秒付费
-- EN: Vidu | platform.vidu.com
-  Key: Register -> Free quota / API key | Limits: Daily free clips + off-peak tier; includes watermark | Notes: Pay-per-second pricing
+- EN: Shengshu Vidu | platform.vidu.com
+  Key: Register -> Free quota / API key | Limits: Daily free video count + off-peak tiers; watermarked | Notes: Pay-per-second
 ### 阿里 通义万相 Wan
 - 官方接入：create.wan.video
 - 获取 Key：每日签到领 10 分；API 走百炼
 - 限额/额度：约 1 条/日（720p/5s）；百炼新户免费秒数
 - 备注：国内可直连；签到制
-- EN: Alibaba Tongyi Wan | create.wan.video
-  Key: Daily check-in for 10 credits; API via Bailian | Limits: Approx. 1 video/day (720p/5s); free seconds for new Bailian users | Notes: Check-in system
+- EN: Alibaba Tongyi Wanxian Wan | create.wan.video
+  Key: Daily sign-in for 10 credits; API via Bailian | Limits: Approx. 1 video/day (720p/5s); free seconds for new Bailian users | Notes: Sign-in based
 ### Google Veo / Gemini Omni / Flow
 - 官方接入：flow.google.com
 - 获取 Key：注册 Google 账号 → Flow；API 走 ai.google.dev
 - 限额/额度：免费 50 分/日（Veo 3.1 Lite）
 - 备注：部分地区需代理；免费带水印
 - EN: Google Veo / Gemini Omni / Flow | flow.google.com
-  Key: Register Google account -> Flow; API via ai.google.dev | Limits: 50 free credits/day (Veo 3.1 Lite) | Notes: Free videos include watermark
+  Key: Register Google account -> Flow; API via ai.google.dev | Limits: Free 50 credits/day (Veo 3.1 Lite) | Notes: Free tier includes watermark
 ### Runway（Gen-4）
 - 官方接入：runway.com
 - 获取 Key：注册 → 一次性 125 分；API 需付费
 - 限额/额度：一次性 125 分（非每日）
 - 备注：需代理；专业向
 - EN: Runway (Gen-4) | runway.com
-  Key: Register -> One-time 125 credits; API requires payment | Limits: One-time 125 credits (not daily) | Notes: Professional focus
+  Key: Register -> One-time 125 credits; API requires payment | Limits: One-time 125 credits (not daily) | Notes: Professional focused
 ### Luma AI（Ray）
 - 官方接入：lumalabs.ai
 - 获取 Key：登录 Luma → 每日免费积分
 - 限额/额度：每日免费条数（以官网为准，带水印）
 - 备注：需代理
 - EN: Luma AI (Ray) | lumalabs.ai
-  Key: Login to Luma -> Daily free credits | Limits: Daily free clips (subject to official website, includes watermark) | Notes: 
+  Key: Login to Luma -> Daily free credits | Limits: Daily free video count (subject to official site, watermarked) | Notes: 
 ### Pika
 - 官方接入：pika.art
 - 获取 Key：登录 Pika → 每日免费积分
 - 限额/额度：每日免费条数（以官网为准，带水印）
 - 备注：需代理
 - EN: Pika | pika.art
-  Key: Login to Pika -> Daily free credits | Limits: Daily free clips (subject to official website, includes watermark) | Notes: 
+  Key: Login to Pika -> Daily free credits | Limits: Daily free video count (subject to official site, watermarked) | Notes: 
 ### Pixverse
 - 官方接入：pixverse.ai
 - 获取 Key：登录 Pixverse → 每日免费积分
 - 限额/额度：每日免费条数（以官网为准，带水印）
 - 备注：需代理
 - EN: Pixverse | pixverse.ai
-  Key: Login to Pixverse -> Daily free credits | Limits: Daily free clips (subject to official website, includes watermark) | Notes: 
+  Key: Login to Pixverse -> Daily free credits | Limits: Daily free video count (subject to official site, watermarked) | Notes: 
 ### Haiper
 - 官方接入：haiper.ai
 - 获取 Key：登录 Haiper → 每日免费积分
 - 限额/额度：每日免费条数（以官网为准，带水印）
 - 备注：需代理
 - EN: Haiper | haiper.ai
-  Key: Login to Haiper -> Daily free credits | Limits: Daily free clips (subject to official website, includes watermark) | Notes: 
+  Key: Login to Haiper -> Daily free credits | Limits: Daily free video count (subject to official site, watermarked) | Notes: 
 ### ZSky AI
 - 官方接入：zsky.ai
 - 获取 Key：注册 ZSky → API key
 - 限额/额度：免费 REST 生成 1080p 视频（额度以官网为准）
 - 备注：需代理；免费层现状以官网为准
 - EN: ZSky AI | zsky.ai
-  Key: Register ZSky -> API key | Limits: Free REST generation of 1080p video (quota subject to official website) | Notes: Free tier status subject to official website
+  Key: Register on ZSky -> API key | Limits: Free REST generation of 1080p video (quota subject to official site) | Notes: Free tier status subject to official site
 
 ## 免费生图 / Free Image Generation
 
@@ -343,14 +371,14 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 限额/额度：注册 25 分（约 3–10 张），无持续免费额度
 - 备注：需代理；之后按量付费
 - EN: Stability AI | platform.stability.ai
-  Key: Register (Google login recommended) -> 25 credits | Limits: 25 credits on registration (approx. 3-10 images), no continuous free tier | Notes: Pay-as-you-go after trial
+  Key: Register (Google login recommended for credits) -> 25 credits | Limits: 25 registration credits (approx. 3-10 images), no recurring free quota | Notes: Pay-per-use thereafter
 ### FLUX（Black Forest Labs）
 - 官方接入：fal.ai/models/black-forest-labs
 - 获取 Key：经 fal.ai / Hugging Face Spaces 免费调用 schnell
 - 限额/额度：FLUX.1 schnell 常免费（每日额度，需排队）
 - 备注：需代理；开源权重可本地
 - EN: FLUX (Black Forest Labs) | fal.ai/models/black-forest-labs
-  Key: Access via fal.ai / Hugging Face Spaces free calls for schnell | Limits: FLUX.1 schnell often free (daily quota, queuing required) | Notes: Open-source weights available for local use
+  Key: Free calls to schnell via fal.ai / Hugging Face Spaces | Limits: FLUX.1 schnell often free (daily quota, queue required) | Notes: Open-source weights available for local use
 ### Google Imagen / Nano Banana
 - 官方接入：ai.google.dev
 - 获取 Key：AI Studio → Get API key
@@ -371,63 +399,70 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 限额/额度：每日免费额度（以官网为准，需刷新）
 - 备注：需代理；免费档够用
 - EN: Leonardo | app.leonardo.ai
-  Key: Login to Leonardo -> Daily free tokens | Limits: Daily free quota (subject to official website, requires refresh) | Notes: Sufficient free tier
+  Key: Login to Leonardo -> Daily free tokens | Limits: Daily free quota (subject to official site, refreshes daily) | Notes: Free tier is sufficient for most needs
 ### Ideogram
 - 官方接入：ideogram.ai
 - 获取 Key：登录 Ideogram → 每日免费额度
 - 限额/额度：每日免费张数（以官网为准，带水印）
 - 备注：需代理；文字渲染强
 - EN: Ideogram | ideogram.ai
-  Key: Login to Ideogram -> Daily free quota | Limits: Daily free images (subject to official website, includes watermark) | Notes: Strong text rendering
+  Key: Login to Ideogram -> Daily free quota | Limits: Daily free image count (subject to official site, watermarked) | Notes: Strong text rendering
 ### Krea
 - 官方接入：krea.ai
 - 获取 Key：登录 Krea → 每日免费积分
 - 限额/额度：每日免费积分（以官网为准）
 - 备注：需代理
 - EN: Krea | krea.ai
-  Key: Login to Krea -> Daily free credits | Limits: Daily free credits (subject to official website) | Notes: 
+  Key: Login to Krea -> Daily free credits | Limits: Daily free credits (subject to official site) | Notes: 
 ### Playground
 - 官方接入：playground.com
 - 获取 Key：登录 Playground → 免费额度
 - 限额/额度：免费生成额度（以官网为准，可商用免费档）
 - 备注：需代理
 - EN: Playground | playground.com
-  Key: Login to Playground -> Free quota | Limits: Free generation quota (subject to official website, commercial use allowed on free tier) | Notes: 
+  Key: Login to Playground -> Free quota | Limits: Free generation quota (subject to official site, free tier allows commercial use) | Notes: 
 ### Microsoft Designer（Bing Image）
 - 官方接入：designer.microsoft.com
 - 获取 Key：登录 Microsoft 账号
 - 限额/额度：每日免费额度（以官网为准）
 - 备注：需代理；免注册门槛低
 - EN: Microsoft Designer (Bing Image) | designer.microsoft.com
-  Key: Login with Microsoft account | Limits: Daily free quota (subject to official website) | Notes: Low entry barrier
+  Key: Login with Microsoft account | Limits: Daily free quota (subject to official site) | Notes: Low barrier to entry
 ### LiblibAI（哩布哩布）
 - 官方接入：liblib.art
 - 获取 Key：登录 → 每日免费算力
 - 限额/额度：每日免费算力（生图，以官网为准）
 - 备注：国内可直连；国内模型社区
 - EN: LiblibAI | liblib.art
-  Key: Login -> Daily free compute | Limits: Daily free compute for image generation (subject to official website) | Notes: Community for models
+  Key: Login -> Daily free compute credits | Limits: Daily free compute credits (image generation, subject to official site) | Notes: Local model community
 ### hiapi.ai
 - 官方接入：api.hiapi.ai
 - 获取 Key：注册 → API key
 - 限额/额度：免费额度（含 GPT 图像）；以官网为准
 - 备注：需代理
 - EN: hiapi.ai | api.hiapi.ai
-  Key: Register -> API key | Limits: Free quota (includes GPT image); subject to official website | Notes: 
+  Key: Register -> API key | Limits: Free quota (includes GPT image); subject to official site | Notes: 
 ### ModelScope（阿里 魔搭）
 - 官方接入：modelscope.cn
 - 获取 Key：注册 → API key
 - 限额/额度：Qwen-Image 等免费调用（非商用，以官网为准）
 - 备注：国内可直连；开源模型社区
 - EN: ModelScope (Alibaba) | modelscope.cn
-  Key: Register -> API key | Limits: Free calls for Qwen-Image etc. (non-commercial, subject to official website) | Notes: Open-source model community
+  Key: Register -> API key | Limits: Free calls for Qwen-Image etc. (non-commercial, subject to official site) | Notes: Open-source model community
 ### Pollinations 免费生图（无需 Key）
 - 官方接入：image.pollinations.ai/prompt/{prompt}?width=&height=
 - 获取 Key：无需 key / 无需账号
 - 限额/额度：经典免费档：每 IP 45 秒 1 张，出图限制在 768×768 区域内按比例缩放，sana 模型；付费版 gen.pollinations.ai/image 需 key
 - 备注：2026-12-21 实测 256×256 请求返回正常 JPEG；MIT 开源可自建
 - EN: Pollinations Free Image Generation (No Key Required) | image.pollinations.ai/prompt/{prompt}?width=&height=
-  Key: No key / no account required | Limits: Classic free tier: 1 image per 45s per IP, scaling within 768x768 area, sana model; paid version gen.pollinations.ai/image requires key | Notes: MIT open-source, self-hostable
+  Key: No key / no account required | Limits: Classic free tier: 1 image per 45s per IP, output scaled within 768x768 area, sana model; paid version gen.pollinations.ai/image requires key | Notes: MIT open-source, self-hostable
+### AI Horde / Stable Horde（众包免费生图/生文）
+- 官方接入：aihorde.net/api/v2/generate/async
+- 获取 Key：匿名可用（apikey=0000000000）；注册可攒 kudos 提优先级
+- 限额/额度：完全免费（志愿 GPU 众包）；匿名请求需排队（ETA 常 10–40 秒），kudos 决定优先级；图像/文本双通道
+- 备注：2026-12-28 实测 /api/v2/status/models 200（图像/文本模型表）+ 匿名 async 提交返回 202；非 OpenAI 协议，需轮询 /check/{id} 取结果
+- EN: AI Horde / Stable Horde (Crowdsourced Free Image/Text) | aihorde.net/api/v2/generate/async
+  Key: Anonymous access allowed (apikey=0000000000); register to accumulate kudos for priority | Limits: Completely free (volunteer GPU crowdsourcing); anonymous requests queue (ETA often 10-40s), kudos determines priority; image/text dual channel | Notes: Non-OpenAI protocol, requires polling /check/{id} for results
 
 ## 高性价比生视频 / Cost-Effective Video
 
@@ -437,31 +472,31 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 限额/额度：按秒付费（实抓价见下方·官网）
 - 备注：国内可直连；性价比看分辨率/时长
 - EN: ByteDance Seedance 2.x (Volcano) | volcengine.com/ark
-  Key: Activate Volcano Ark -> API key | Limits: Pay-per-second pricing (see official website for actual rates) | Notes: Cost-effectiveness depends on resolution/duration
+  Key: Activate Volcano Ark -> API key | Limits: Pay-per-second (see official site for current pricing) | Notes: Cost-performance depends on resolution/duration
 - 单条价：⚠️ unverified（https://www.volcengine.com/product/ark 实抓未命中）
 ### 阿里 万相 Wan 3.0（百炼）
 - 官方接入：bailian.console.aliyun.com
 - 获取 Key：百炼 API key
 - 限额/额度：分分辨率按量；新户免费秒数
 - 备注：国内可直连
-- EN: Alibaba Wan 3.0 (Bailian) | bailian.console.aliyun.com
-  Key: Bailian API key | Limits: Pay-as-you-go by resolution; free seconds for new users | Notes: 
+- EN: Alibaba Wanxian Wan 3.0 (Bailian) | bailian.console.aliyun.com
+  Key: Bailian API key | Limits: Pay-per-use by resolution; free seconds for new users | Notes: 
 - 单条价：⚠️ unverified（https://help.aliyun.com/zh/model-studio/billing-of-model-studio 实抓未命中）
 ### 快手 Kling（分分辨率价）
 - 官方接入：app.klingai.com 开发者定价
 - 获取 Key：开发者中心 API key
 - 限额/额度：分分辨率按量（实抓价见下方·官网）
 - 备注：国内可直连
-- EN: Kuaishou Kling (Resolution-based Pricing) | app.klingai.com developer pricing
-  Key: Developer Center API key | Limits: Pay-as-you-go by resolution (see official website for actual rates) | Notes: 
-- 实抓价目（节选，最低档起）：$1、$2（https://klingai.com/app/pricing，as of 2026-12-25）
+- EN: Kuaishou Kling (by resolution) | app.klingai.com developer pricing
+  Key: Developer Center API key | Limits: Pay-per-use by resolution (see official site for current pricing) | Notes: 
+- 实抓价目（节选，最低档起）：$1、$2（https://klingai.com/app/pricing，as of 2026-12-28）
 ### Kie.ai（视频/图像/音乐/LLM 聚合）
 - 官方接入：kie.ai（docs.kie.ai）
 - 获取 Key：注册 → 免费 API key
 - 限额/额度：新用户 80 免费 credit（≈$0.40）；credit 不过期；按量价最高 40% off 官方/Fal；失败任务免费
 - 备注：跨模态聚合（视频/图像/音乐/chat 共 700+ 模型）；LTX 2.5/Vidu 等打折；需代理
 - EN: Kie.ai (Video/Image/Music/LLM Aggregator) | kie.ai (docs.kie.ai)
-  Key: Register -> Free API key | Limits: New users get 80 free credits (approx. $0.40); credits do not expire; pay-as-you-go up to 40% off official/fal prices; failed tasks free | Notes: Cross-modal aggregator (700+ models); discounts for LTX 2.5/Vidu etc.
+  Key: Register -> Free API key | Limits: 80 free credits for new users (approx. $0.40); credits do not expire; pay-per-use up to 40% off official/Fal prices; failed tasks free | Notes: Cross-modal aggregator (video/image/music/chat with 700+ models); discounts on LTX 2.5/Vidu etc.
 
 ## 高性价比生图 / Cost-Effective Image
 
@@ -472,38 +507,38 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 备注：需代理
 - EN: xAI Grok Imagine | console.x.ai
   Key: xAI Console -> API key | Limits: Pay-per-image (low-cost tier) | Notes: 
-- 实抓价目（节选，最低档起）：$0.02、$0.08、$0.1、$0.2（https://docs.x.ai/，as of 2026-12-25）
+- 实抓价目（节选，最低档起）：$0.02、$0.08、$0.1、$0.2（https://docs.x.ai/，as of 2026-12-28）
 ### fal.ai（开源图/视频托管）
 - 官方接入：fal.ai
 - 获取 Key：注册 → API key；有试用额度
 - 限额/额度：开源模型按量极便宜（实抓价见下方）
 - 备注：需代理；开源模型最便宜档
 - EN: fal.ai (Open-source Image/Video Hosting) | fal.ai
-  Key: Register -> API key; Trial credits available | Limits: Open-source models very cheap pay-as-you-go (see official site for rates) | Notes: Cheapest tier for open-source models
-- 实抓价目（节选，最低档起）：$2e-06、$5e-06、$8e-06、$9e-06（https://fal.ai/pricing，as of 2026-12-25）
+  Key: Register -> API key; has trial quota | Limits: Extremely cheap pay-per-use for open-source models (see official site for current pricing) | Notes: Most affordable tier for open-source models
+- 实抓价目（节选，最低档起）：$2e-06、$5e-06、$8e-06、$9e-06（https://fal.ai/pricing，as of 2026-12-28）
 ### Together / Novita（便宜推理）
 - 官方接入：api.together.ai · novita.ai
 - 获取 Key：注册 → API key
 - 限额/额度：开源模型按量，极便宜
 - 备注：需代理
-- EN: Together / Novita (Low-cost Inference) | api.together.ai / novita.ai
-  Key: Register -> API key | Limits: Open-source models pay-as-you-go, very cheap | Notes: 
-- 实抓价目（节选，最低档起）：$0、$0.0015、$0.0035、$0.0045（https://www.together.ai/pricing，as of 2026-12-25）
+- EN: Together / Novita (Cheap Inference) | api.together.ai / novita.ai
+  Key: Register -> API key | Limits: Pay-per-use for open-source models, extremely cheap | Notes: 
+- 实抓价目（节选，最低档起）：$0、$0.0015、$0.0035、$0.0045（https://www.together.ai/pricing，as of 2026-12-28）
 ### 硅基流动（国产便宜档）
 - 官方接入：api.siliconflow.cn
 - 获取 Key：注册 → API 密钥
 - 限额/额度：开源模型按量；部分免费
 - 备注：国内可直连
-- EN: SiliconFlow (Low-cost Tier) | api.siliconflow.cn
-  Key: Register -> API Keys | Limits: Open-source models pay-as-you-go; some free | Notes: 
-- 实抓价目（节选，最低档起）：$6、$7、$11（https://cloud.siliconflow.cn/pricing，as of 2026-12-25）
+- EN: SiliconFlow (Cheap Tier) | api.siliconflow.cn
+  Key: Register -> API Key | Limits: Pay-per-use for open-source models; some free | Notes: 
+- 实抓价目（节选，最低档起）：$6、$7、$11（https://cloud.siliconflow.cn/pricing，as of 2026-12-28）
 ### Replicate（便宜推理）
 - 官方接入：replicate.com
 - 获取 Key：注册 → API tokens
 - 限额/额度：按量计费（开源模型极便宜；以官网为准）
 - 备注：需代理；托管大量开源图/视频模型
-- EN: Replicate (Low-cost Inference) | replicate.com
-  Key: Register -> API tokens | Limits: Pay-as-you-go (open-source models very cheap; subject to official website) | Notes: Hosts many open-source image/video models
+- EN: Replicate (Cheap Inference) | replicate.com
+  Key: Register -> API tokens | Limits: Pay-per-use (open-source models extremely cheap; subject to official site) | Notes: Hosts many open-source image/video models
 
 ## 免费 TTS 语音 / Free TTS / Voice
 
@@ -513,42 +548,42 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 限额/额度：免费约 1 万字符/月（不可商用；以官网为准）
 - 备注：需代理；音质顶尖
 - EN: ElevenLabs | elevenlabs.io
-  Key: Register -> API key | Limits: Free approx. 10k chars/month (non-commercial; subject to official website) | Notes: Top-tier audio quality
+  Key: Register -> API key | Limits: Free approx. 10k characters/month (non-commercial; subject to official site) | Notes: Top-tier audio quality
 ### Google Cloud TTS
 - 官方接入：cloud.google.com/text-to-speech
 - 获取 Key：GCP 项目 → API key
 - 限额/额度：WaveNet 每月 100 万字符免费（以官网为准）
 - 备注：需代理
 - EN: Google Cloud TTS | cloud.google.com/text-to-speech
-  Key: GCP Project -> API key | Limits: WaveNet 1M chars free per month (subject to official website) | Notes: 
+  Key: GCP project -> API key | Limits: 1 million free WaveNet characters/month (subject to official site) | Notes: 
 ### Azure Neural TTS
 - 官方接入：learn.microsoft.com/azure/ai-services/speech-service
 - 获取 Key：Azure 账号 → Speech key
 - 限额/额度：神经语音每月 50 万字符免费（以官网为准）
 - 备注：需代理
 - EN: Azure Neural TTS | learn.microsoft.com/azure/ai-services/speech-service
-  Key: Azure account -> Speech key | Limits: Neural voices 500k chars free per month (subject to official website) | Notes: 
+  Key: Azure account -> Speech key | Limits: 500k free neural voice characters/month (subject to official site) | Notes: 
 ### Amazon Polly
 - 官方接入：aws.amazon.com/polly
 - 获取 Key：AWS 账号（免费层前一年）
 - 限额/额度：标准语音每月 500 万字符（前一年免费，以官网为准）
 - 备注：需代理
 - EN: Amazon Polly | aws.amazon.com/polly
-  Key: AWS account (free tier first year) | Limits: Standard voices 5M chars free per month (first year, subject to official website) | Notes: 
+  Key: AWS account (free tier for first year) | Limits: 5 million standard voice characters/month (free for first year, subject to official site) | Notes: 
 ### Inworld
 - 官方接入：platform.inworld.ai
 - 获取 Key：注册 → API key
 - 限额/额度：免费 70 分钟 TTS + 100 自定义音色（以官网为准）
 - 备注：需代理；实时语音智能体
 - EN: Inworld | platform.inworld.ai
-  Key: Register -> API key | Limits: Free 70 min TTS + 100 custom voices (subject to official website) | Notes: Real-time voice agents
+  Key: Register -> API key | Limits: Free 70 minutes TTS + 100 custom voices (subject to official site) | Notes: Real-time voice agents
 ### Fish Audio
 - 官方接入：fish.audio
 - 获取 Key：注册 → API key
 - 限额/额度：免费层（个人使用，以官网为准）
 - 备注：需代理；中英音色多
 - EN: Fish Audio | fish.audio
-  Key: Register -> API key | Limits: Free tier (personal use, subject to official website) | Notes: Many voice styles
+  Key: Register -> API key | Limits: Free tier (personal use, subject to official site) | Notes: Many Chinese/English voice models
 
 ## 付费 LLM 聚合路由 / Paid LLM API Aggregators
 
@@ -558,60 +593,74 @@ _as-of: 2026-12-25 · 每 5 字段：名称 / 官方接入 / 获取Key / 限额 
 - 限额/额度：免费层：$5/月额度；付费层按量，零加价
 - 备注：OpenAI 兼容网关；无预存费门槛；需 Vercel 账号（免信用卡可领免费额度）；定价见官网模型页
 - EN: Vercel AI Gateway | ai-gateway.vercel.sh/v1
-  Key: Register Vercel account -> Dashboard -> AI Gateway -> Get API Key | Limits: Free tier: $5/month credit; paid tier pay-as-you-go, zero markup | Notes: OpenAI compatible gateway; no upfront fee threshold; Vercel account required (no credit card needed for free credit); pricing on official model page
+  Key: Register Vercel account -> Dashboard -> AI Gateway -> Get API Key | Limits: Free tier: $5/month quota; paid tier pay-per-use, zero markup | Notes: OpenAI compatible gateway; no pre-fee threshold; Vercel account required (credit card not required for free quota); pricing on official model page
 ### Haimaker（AI API 网关）
 - 官方接入：api.haimaker.ai/v1
 - 获取 Key：注册 haimaker.ai → API key
 - 限额/额度：按量计费，大模型无平台加成（与上游同价）；haimaker/auto 自动路由；免费额度以官网为准
 - 备注：OpenAI 兼容；单 key 路由 29 家 300+ 模型；免订阅；需代理
 - EN: Haimaker (AI API Gateway) | api.haimaker.ai/v1
-  Key: Register at haimaker.ai -> API key | Limits: Pay-as-you-go, no platform markup for LLMs (same price as upstream); haimaker/auto auto-routing; free quota subject to official website | Notes: OpenAI compatible; single key routes 29 providers with 300+ models; no subscription required
+  Key: Register on haimaker.ai -> API key | Limits: Pay-per-use, no platform markup for LLMs (same price as upstream); haimaker/auto auto-routing; free quota subject to official site | Notes: OpenAI compatible; single key routes 29 providers with 300+ models; no subscription required
 ### 美团 LongCat（LongCat-2.5）
 - 官方接入：https://api.longcat.chat/openai
 - 获取 Key：注册 longcat.chat/platform（手机/邮箱，国内需实名）→ API Keys 页创建
 - 限额/额度：LongCat-2.5 限时价：输入 ¥2/M($0.30/M)，缓存命中 ¥0.04/M($0.006/M≈免费)，输出 ¥8/M($1.20/M)；1M 上下文/256K 输出；按量付费需预充值或购 Token 包(30天有效)；现行官方文档无每日免费额度（社区：2026-03 曾有 5500万/日，2026-06 起称已调整），以官网为准
 - 备注：美团(三快)官方，主体可信；OpenAI+Anthropic 双格式（Anthropic base=https://api.longcat.chat/anthropic）；北京直连 2026-12-07 实测存活(401=需key)；缓存命中价为常规1/50，长上下文稳定场景性价比极高
 - EN: Meituan LongCat (LongCat-2.5) | https://api.longcat.chat/openai
-  Key: Register at longcat.chat/platform (phone/email) -> Create on API Keys page | Limits: LongCat-2.5 promo pricing: Input $0.30/M, Cache hit $0.006/M (near-free), Output $1.20/M; 1M context/256K output; pay-as-you-go requires prepayment or Token pack (30-day validity); no daily free quota in current docs (subject to official website) | Notes: Official Meituan service; OpenAI+Anthropic dual formats; cache hit price is 1/50 of standard, high value for long-context stable scenarios
+  Key: Register on longcat.chat/platform (phone/email) -> Create on API Keys page | Limits: LongCat-2.5 limited-time price: Input ¥2/M ($0.30/M), cache hit ¥0.04/M ($0.006/M approx. free), Output ¥8/M ($1.20/M); 1M context/256K output; pay-per-use requires pre-charge or Token pack (30 days valid); current official docs have no daily free quota, subject to official site | Notes: Official Meituan, reliable entity; OpenAI+Anthropic dual formats (Anthropic base=https://api.longcat.chat/anthropic); cache hit price is 1/50 of regular, high cost-performance for stable long context
 ### UIUIAPI（官方转发折扣聚合）
 - 官方接入：api1.uiuiapi.com/api/pricing（主站 api.uiuihao.com）
 - 获取 Key：注册充值后建 key（支付宝 / 微信）
 - 限额/额度：官方渠道转发，额度 3.7 CNY = 1 USD（≈官网价 49.3%）；163 个模型公开价，最低分组倍率 0.5（🔥 SSSvip特惠），按量计费
 - 备注：2026-12-21 实测 api1.uiuiapi.com/api/pricing 返回 200（new-api 结构）；主副站数据不互通，支持发票；无 SLA，额度长期有效
 - EN: UIUIAPI (Official Forwarding Discount Aggregator) | api1.uiuiapi.com/api/pricing (main site api.uiuihao.com)
-  Key: Register and recharge to create key | Limits: Official channel forwarding, rate 3.7 CNY = 1 USD (approx. 49.3% of official price); 163 models with public pricing, minimum tier multiplier 0.5, pay-as-you-go | Notes: Main and sub-site data not shared; supports invoices; no SLA, credits valid long-term
+  Key: Register and recharge to create key (Alipay / WeChat) | Limits: Official channel forwarding, quota 3.7 CNY = 1 USD (approx. 49.3% of official price); 163 models with public pricing, lowest group multiplier 0.5, pay-per-use | Notes: Main and sub-site data not shared, supports invoices; no SLA, quotas valid long-term
 ### AIMLAPI（多模型聚合 + 免费试用档）
 - 官方接入：api.aimlapi.com/api/v1
 - 获取 Key：注册 aimlapi.com → app/sign-up 取 key
 - 限额/额度：1484 个模型（2026-12-21 实测 /api/v1/models）；官网设免费模型档（GPT-6.2 / Claude Fable / Gemini 4 / DeepSeek V4.1 free）与免卡 playground；预付 $20 起，支持加密货币
 - 备注：聚合型（多上游）+ 自身托管开源模型；免费额度数量与规则随官网调整
 - EN: AIMLAPI (Multi-model Aggregator + Free Trial Tier) | api.aimlapi.com/api/v1
-  Key: Register at aimlapi.com -> Get key at app/sign-up | Limits: 1484 models; website offers free model tier (GPT-6.2 / Claude Fable / Gemini 4 / DeepSeek V4.1 free) and card-free playground; prepay from $20, supports crypto | Notes: Aggregator + self-hosted open-source models; free quota and rules subject to official website
+  Key: Register on aimlapi.com -> app/sign-up to get key | Limits: 1484 models; official site offers free model tier (GPT-6.2 / Claude Fable / Gemini 4 / DeepSeek V4.1 free) and card-free playground; $20 minimum prepayment, supports crypto | Notes: Aggregator (multiple upstreams) + self-hosted open-source models; free quota quantities and rules subject to official site
 ### Atlas Cloud（多模态聚合 + Coding Plan）
 - 官方接入：api.atlascloud.ai/v1
 - 获取 Key：注册 atlascloud.ai → 控制台建 key
 - 限额/额度：Coding Plan $10/月起（16.5M points/周，含 Claude Code / Cursor / Codex / Cline / OpenCode，DeepSeek / GLM / Kimi / MiniMax 可用）；按量价=官网价，606 个模型价目公开；图像/视频常有阶段性 giveback 折扣（Nano Banana 3 -50%、Kling V4 -42% 等）
 - 备注：2026-12-21 实测官网 200，/v1/models 无 key 返回 401（正常）；多模态聚合（图像/视频/音频/3D），非免费层，按性价比档收录
 - EN: Atlas Cloud (Multi-modal Aggregator + Coding Plan) | api.atlascloud.ai/v1
-  Key: Register at atlascloud.ai -> Create key in Console | Limits: Coding Plan from $10/month (16.5M points/week, includes Claude Code / Cursor / Codex / Cline / OpenCode, DeepSeek / GLM / Kimi / MiniMax available); pay-as-you-go matches official pricing, 606 models public; periodic discounts for image/video (Nano Banana 3 -50%, Kling V4 -42% etc.) | Notes: Multi-modal aggregator (image/video/audio/3D), not a free tier, included for cost-effectiveness
+  Key: Register on atlascloud.ai -> Create key in console | Limits: Coding Plan from $10/month (16.5M points/week, includes Claude Code / Cursor / Codex / Cline / OpenCode, DeepSeek / GLM / Kimi / MiniMax available); pay-per-use = official price, 606 models public pricing; image/video often have phased giveback discounts | Notes: Multi-modal aggregator (image/video/audio/3D), not free tier, included for cost-performance tier
 ### NanoGPT（聚合 + 订阅含 API 额度）
 - 官方接入：api.nano-gpt.com/api/v1
 - 获取 Key：注册 nano-gpt.com → 设置页创建 API key（Bearer 或 x-api-key）
 - 限额/额度：PRO $12/月起：含 60M input tokens/周（每周一 00:00 UTC 重置，输出免费）、4 个生图模型 100 张/日，Web 与 API 同享；按量 $0.10(crypto)/$1(card) 起充，1327 个文本/图像/视频/3D/音频模型
 - 备注：2026-12-21 实测官网与 API 文档页均 200；GLM/DeepSeek/Kimi/MiniMax/Qwen 开源模型含在订阅内；闭源模型/视频/语音按 balance 计费
 - EN: NanoGPT (Aggregator + Subscription with API Quota) | api.nano-gpt.com/api/v1
-  Key: Register at nano-gpt.com -> Create API key in Settings (Bearer or x-api-key) | Limits: PRO from $12/month: includes 60M input tokens/week (resets Monday 00:00 UTC, output free), 100 images/day for 4 models, shared between Web and API; pay-as-you-go from $0.10(crypto)/$1(card), 1327 text/image/video/3D/audio models | Notes: Open-source models (GLM/DeepSeek/Kimi/MiniMax/Qwen) included in subscription; closed-source models/video/voice billed via balance
+  Key: Register on nano-gpt.com -> Create API key in settings (Bearer or x-api-key) | Limits: PRO from $12/month: includes 60M input tokens/week (resets Mon 00:00 UTC, output free), 100 images/day for 4 image models, shared between Web and API; pay-per-use from $0.10 (crypto) / $1 (card) recharge, 1327 text/image/video/3D/audio models | Notes: GLM/DeepSeek/Kimi/MiniMax/Qwen open-source models included in subscription; closed-source models/video/audio billed by balance
 ### No.1-API（多线路聚合中转）
 - 官方接入：api.rcouyi.com（主站）+ hk/us/sg/jp 等 7 条线路（控制台取当前 API 地址）
 - 获取 Key：注册 platform.rcouyi.com → 控制台创建令牌（支付宝 / 微信）
 - 限额/额度：官方价 USD 定价汇率 6.7 CNY/USD，tier 档 0.75x（普通档 1x）；按量计费，无免费层（充值后用）
 - 备注：2026-12-21 实测 api.rcouyi.com 直连超时、代理可达 200，/api/status 返回 200（usd_pricing.tier=[0.75,1]），/v1/models 401=需 key；new-api 结构、多线路自建 CDN，运营主体注册状态未知
-- EN: No.1-API (Multi-line Aggregator Relay) | api.rcouyi.com (main) + 7 lines (hk/us/sg/jp etc., get current API address from console)
-  Key: Register at platform.rcouyi.com -> Create token in Console | Limits: Official USD pricing at 6.7 CNY/USD exchange rate, tier 0.75x (standard 1x); pay-as-you-go, no free tier (for recharged use) | Notes: new-api structure, multi-line self-built CDN, operator registration status unknown
+- EN: No.1-API (Multi-line Aggregator Proxy) | api.rcouyi.com (main) + hk/us/sg/jp etc. 7 lines (get current API address from console)
+  Key: Register on platform.rcouyi.com -> Create token in console (Alipay / WeChat) | Limits: Official price USD with 6.7 CNY/USD exchange rate, tier 0.75x (normal 1x); pay-per-use, no free tier (use after recharge) | Notes: new-api structure, multi-line self-built CDN, operating entity registration status unknown
 ### CloseAI（官方转发 + 对公发票）
 - 官方接入：api.openai-proxy.org/v1
 - 获取 Key：注册 closeai-asia.com → 充值后建 key（支付宝 / 微信 / 对公）
 - 限额/额度：官方转发倍率：研发套餐 1.25x（累计充值 ¥5000 激活）、大客户 1.1x（¥10000）、商务套餐 1.5x + 最高 5% 消费返现；无免费层
 - 备注：2026-12-21 实测官网 /pricing 与文档 200、api.openai-proxy.org/v1/models 401=需 key；宣称 100% 官方通道、支持开票与自动重试；注册主体公开可查
 - EN: CloseAI (Official Forwarding + Corporate Invoice) | api.openai-proxy.org/v1
-  Key: Register at closeai-asia.com -> Recharge and create key | Limits: Official forwarding multipliers: R&D pack 1.25x (activated at 5000 CNY cumulative), Enterprise 1.1x (10000 CNY), Business pack 1.5x + up to 5% cashback; no free tier | Notes: Claims 100% official channel, supports invoicing and auto-retry; registration entity publicly available
+  Key: Register on closeai-asia.com -> Create key after recharge (Alipay / WeChat / Corporate) | Limits: Official forwarding multiplier: R&D package 1.25x (activated at ¥5000 cumulative recharge), Enterprise 1.1x (¥10000), Business package 1.5x + up to 5% consumption cashback; no free tier | Notes: Claims 100% official channel, supports invoicing and auto-retry; registration entity publicly verifiable
+### OurToken（统一 LLM API，多厂商折扣）
+- 官方接入：api.ourtoken.ai/v1
+- 获取 Key：注册 ourtoken.ai → API keys
+- 限额/额度：官方价 20%（OpenAI 系）/40%（Claude 系）折扣，按量计费；无免费层；支持缓存读写计价
+- 备注：2026-12-28 实测 ourtoken.ai 200、api.ourtoken.ai/v1/models 无 key 401=需 key（存活）；注册主体公开可查；官网宣称支持 Claude Code / Codex
+- EN: OurToken (Unified LLM API, Multi-vendor Discount) | api.ourtoken.ai/v1
+  Key: Register on ourtoken.ai -> API keys | Limits: 20% (OpenAI family) / 40% (Claude family) discount off official price, pay-per-use; no free tier; supports cache read/write pricing | Notes: Registration entity publicly verifiable; official site claims support for Claude Code / Codex
+### XiuRouter / XiuAI（多厂商折扣路由）
+- 官方接入：router.xiu.ai/v1
+- 获取 Key：注册 xiu.ai → Console → Keys
+- 限额/额度：官方价 39%–93% 折扣按量计费（GPT/Claude/Gemini/DeepSeek/GLM/Kimi/Qwen）；无免费层；另提供 uncensored 变体
+- 备注：2026-12-28 实测 router.xiu.ai 200、/v1/models 401=需 key（存活）；注册主体可查；官网称不使用对话数据训练
+- EN: XiuRouter / XiuAI (Multi-vendor Discount Router) | router.xiu.ai/v1
+  Key: Register on xiu.ai -> Console -> Keys | Limits: 39%-93% discount off official price for pay-per-use (GPT/Claude/Gemini/DeepSeek/GLM/Kimi/Qwen); no free tier; also offers uncensored variants | Notes: Registration entity verifiable; official site states conversational data not used for training
